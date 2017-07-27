@@ -38,5 +38,5 @@ Can be anything. Just make sure the transmission bit rate is set appropriate.
 In the case of DroneBridge the payload can be on of the following things:
 * DroneBridge communication protocol (change settings etc.)
 * MSP (Multiwii Serial Protocol)
-* H264 in MPEP-TS container in case of GoPro video transmission using DroneBridge video module
-* LTM (Light telemetry protocol)
+* H264 in MPEG-TS container in case of GoPro video transmission using DroneBridge video module
+* LTM (Light Telemetry Protocol)
