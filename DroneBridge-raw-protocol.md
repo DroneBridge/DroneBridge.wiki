@@ -1,7 +1,7 @@
 # DroneBridge raw protocol
 
 This protocol is used for long range communication in monitor mode. Please note that it differs from the protocol used in wifibroadcast. However the basic idea behind it is the same.
-DroneBridge uses 802.11 data frames for communication. This might change in the future as wifibroadcast already uses many other types of frames which might be better suited.
+DroneBridge uses 802.11 data frames for communication. This might change in the future as wifibroadcast already uses many other type of frames which might be better suited.
 
 ## Protocol structure
 
