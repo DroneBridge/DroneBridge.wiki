@@ -20,29 +20,17 @@ FCF | dest. mac | src. mac | version | port | direction | payload length | crc |
 :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---:
 4 bytes | 6 bytes | 6 bytes | 1 byte | 1 byte | 1 byte | 2 bytes | 1 byte | 2 bytes
 
-**FCF:** data frame: `0x08 0x00 0x00 0x00`
-
-**dest. mac:** use the mac of receiving interface. FIRST BYTE HAS TO BE 0x01! Overwrite it!
-
-**src. mac:** use the mac of sending interface. Nowhere used yet
-
-**version:** `0x01`
-
-**port:** 
-* DB-control: `0x01` 
-* DB-LTM: `0x02` 
-* DB-video: `0x03` 
-* DB-comm: `0x04`
-
-**direction:** 
-* `0x01` if packet is for drone
-* `0x02` if packet is for groundstation
-
-**payload length:** Should be clear
-
-**crc:** crc8 of `[version][port][direction][payload-length]` NOT USED YET
-
-**undefined:** set it to `0x10 0x86` and everything will be fine
+Field | description
+:---: | :---:
+**FCF** | data frame: `0x08 0x00 0x00 0x00`
+**dest. mac** | use the mac of receiving interface. First byte has to be 0x01! Overwrite it.
+**src. mac** | use the mac of sending interface. Nowhere used yet
+**version** | `0x01`
+**port** | <ul><li>DB-control: `0x01`</li><li>DB-LTM: `0x02`</li><li>DB-video: `0x03` </li><li>DB-comm: `0x04`</li></ul>   
+**direction** | `0x01` if packet is for drone `0x02` if packet is for groundstation
+**payload length** | Should be clear
+**crc** | crc8 of `[version][port][direction][payload-length]` NOT USED YET
+**undefined** | set it to `0x10 0x86` and everything will be fine
 
 ### payload
 
