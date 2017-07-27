@@ -12,7 +12,7 @@ Radiotapheader | custom IEEE 802.11 header | payload
 
 Use any that works. You can set the transmission bit rate here. Higher bit rate means less latency and more data but also less range. You can use the on of wifibroadcast e.g.
 
-### custom IEEE 802.11 header
+### Custom IEEE 802.11 header
 
 This is whats different.
 
@@ -32,7 +32,7 @@ Field | description
 **crc** | crc8 of `[version][port][direction][payload-length]` NOT USED YET
 **undefined** | set it to `0x10 0x86` and everything will be fine
 
-### payload
+### Payload
 
 Can be anything. Just make sure the transmission bit rate is set appropriate.
 In the case of DroneBridge the payload can be on of the following things:
