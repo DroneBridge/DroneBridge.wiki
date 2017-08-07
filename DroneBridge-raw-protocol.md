@@ -16,7 +16,7 @@ Use any that works. You can set the transmission bit rate here. Higher bit rate 
 
 This is whats different.
 
-FCF | dest. mac | src. mac | version | port | direction | payload length | crc | undefined
+FCF | dest. mac | src. mac | version | port | direction | payload length | crc | Seq. num
 :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---:
 4 bytes | 6 bytes | 6 bytes | 1 byte | 1 byte | 1 byte | 2 bytes | 1 byte | 2 bytes
 
@@ -30,7 +30,7 @@ Field | description
 **direction** | `0x01` if packet is for drone `0x02` if packet is for groundstation
 **payload length** | Should be clear
 **crc** | crc8 of `[version][port][direction][payload-length]` NOT USED YET
-**undefined** | set it to `0x10 0x86` and everything will be fine
+**sequ. num** | is overwritten anyway
 
 ### Payload
 
