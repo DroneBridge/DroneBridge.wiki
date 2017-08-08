@@ -1,7 +1,8 @@
 # DroneBridge raw protocol
 
 This protocol is used for long range communication in monitor mode. Please note that it differs from the protocol used in wifibroadcast. However the basic idea behind it is the same.
-DroneBridge uses 802.11 data frames for communication. This might change in the future as wifibroadcast already uses many other type of frames which might be better suited.
+DroneBridge uses 802.11 data frames with Ralink cards and beacon frames with Atheros cards to communicate.
+The protocol allows simple plug & fly as no configuration is needed. Changing the `comm id` is required if multiple pilots want to use the same frequency.
 
 ## Protocol structure
 
@@ -16,14 +17,16 @@ Use any that works. You can set the transmission bit rate here. Higher bit rate 
 
 This is whats different.
 
-FCF | dest. mac | src. mac | version | port | direction | payload length | crc | Seq. num
-:---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---:
-4 bytes | 6 bytes | 6 bytes | 1 byte | 1 byte | 1 byte | 2 bytes | 1 byte | 2 bytes
+FCF | odd | direction | comm id | src. mac | version | port | direction | payload length | crc | Seq. num
+:---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---:
+4 bytes | 1 byte | 1 byte | 4 bytes | 6 bytes | 1 byte | 1 byte | 1 byte | 2 bytes | 1 byte | 2 bytes
 
 Field | description
 :---: | :---:
-**FCF** | data frame: `0x08 0x00 0x00 0x00`
-**dest. mac** | use the mac of receiving interface. First byte has to be 0x01! Overwrite it.
+**FCF** | <ul><li>data frame: `0x08 0x00 0x00 0x00`</li><li>beacon frame: `0x80 0x00 0x00 0x00`</li></ul>
+**odd ** | First byte has to be `0x01`
+**direction** | see further down. For compatibility reasons with libpcap (this is part of dest mac address)
+**comm id** | Has to be the same on drone and groundstation. To determine for whom the packet is
 **src. mac** | use the mac of sending interface. Nowhere used yet
 **version** | `0x01`
 **port** | <ul><li>DB-control: `0x01`</li><li>DB-LTM: `0x02`</li><li>DB-video: `0x03` </li><li>DB-comm: `0x04`</li></ul>   
