@@ -24,7 +24,7 @@ FCF | odd | direction | comm id | src. mac | version | port | direction | payloa
 Field | description
 :---: | :---:
 **FCF** | <ul><li>data frame: `0x08 0x00 0x00 0x00`</li><li>beacon frame: `0x80 0x00 0x00 0x00`</li></ul>
-**odd ** | First byte has to be `0x01`
+**odd** | First byte has to be `0x01`
 **direction** | see further down. For compatibility reasons with libpcap (this is part of dest mac address)
 **comm id** | Has to be the same on drone and groundstation. To determine for whom the packet is
 **src. mac** | use the mac of sending interface. Nowhere used yet
