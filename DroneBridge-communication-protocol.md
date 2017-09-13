@@ -30,6 +30,16 @@ This protocol is based on JSON which can be transported using the DroneBridge Ra
 }
 ```
 
+## MSP Message
+MSP commands get sent directly by the communication module. They get addressed directly to the RX control module
+```javascript
+{ "destination": 1, 
+  "type": "mspcommand",
+  "MSP": "<a BASE64 encoded MSP command>",
+  "id": 1234
+}
+```
+
 ## Settings change: Wifibroadcast and DroneBridge
 ```javascript
 { "destination": 2, 
@@ -63,7 +73,7 @@ This protocol is based on JSON which can be transported using the DroneBridge Ra
 ```
 
 ## Fields
-* **destination**: 1 for groundstation only; 2 for groundstation and drone; 3 for GoPro, 4 for app
+* **destination**: Who should process the JSON? --> 1 for groundstation only; 2 for groundstation and drone; 3 for GoPro, 4 for app
 * **request**: What settings are requested? Choose: dronebridge, wifibroadcast, gopro
 * **response**: What settings are included? Choose: dronebridge, wifibroadcast, gopro
 * **id**: random 4 digit ID to identify request and response
