@@ -67,3 +67,6 @@ This protocol is based on JSON which can be transported using the DroneBridge Ra
 * "response": What settings are included? Choose: dronebridge, wifibroadcast, gopro
 * "id": random 4 digit ID to identify request and response
 * "settings": Object with all settings inside. "name1" etc. are the names from the original settingss file
+
+# Sequence Diagramms
+![Settings Request Sequence Diagramm](https://raw.githubusercontent.com/seeul8er/DroneBridge/master/wiki/Comm_Sequence_SettingsRequest.jpg)
