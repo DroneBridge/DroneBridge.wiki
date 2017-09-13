@@ -1,0 +1,69 @@
+# What can it do?
+* **Request settings** and configuration of drone, groundstation and camera including: DroneBridge-, GoPro-, Wifibroadcast-Settings
+* **Change settings** of DroneBridge, Wifibroadcast and GoPro
+* Easily to be extended to send any command to groundstation or drone. Like shell commands
+
+This protocol is based on JSON which can be transported using the DroneBridge Raw protocol (Groundstation <--> Drone), DroneBridge USB protocol (App <--> Groundstation) or standard network protocols like UDP (wifi mode or USB tethering)
+
+# JSON Format
+## Settings request
+```javascript
+{ "destination": 1, 
+  "type": "settingsrequest",
+  "request": "dronebridge",
+  "id": 1234
+}
+```
+
+## Settings response
+```javascript
+{ "destination": 4, 
+  "type": "settingsresponse",
+  "response": "dronebridge",
+  "id": 1234,
+  "settings":
+     {
+       "name1": "value1",
+       "name2": "value2",
+     }
+}
+```
+
+## Settings change: Wifibroadcast and DroneBridge
+```javascript
+{ "destination": 2, 
+  "type": "settingschange",
+  "change": "dronebridge",
+  "id": 4321,
+  "settings":
+     {
+       "name1": "value4",
+       "name2": "value2",
+     }
+}
+```
+
+## Settings change: GoPro
+```javascript
+{ "destination": 3, 
+  "type": "settingschange",
+  "change": "gopro",
+  "id": 4321,
+  "command": "http://10.5.5.9/gp/gpControl/setting/62/2500000"
+}
+```
+
+## Settings change success message
+```javascript
+{ "destination": 4, 
+  "type": "settingssuccess",
+  "id": 4321
+}
+```
+
+## Fields
+* "destination": 1 for groundstation only; 2 for groundstation and drone; 3 for GoPro, 4 for app
+* "request": What settings are requested? Choose: dronebridge, wifibroadcast, gopro
+* "response": What settings are included? Choose: dronebridge, wifibroadcast, gopro
+* "id": random 4 digit ID to identify request and response
+* "settings": Object with all settings inside. "name1" etc. are the names from the original settingss file
