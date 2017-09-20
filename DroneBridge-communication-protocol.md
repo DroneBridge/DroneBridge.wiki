@@ -44,7 +44,7 @@ MSP commands get sent directly by the communication module. They get addressed d
 ```javascript
 { "destination": 2, 
   "type": "settingschange",
-  "change": "dronebridge",
+  "change": "db",
   "id": 4321,
   "settings":
      {
@@ -79,6 +79,7 @@ MSP commands get sent directly by the communication module. They get addressed d
 * **response**: What settings are included? Choose: dronebridge, wifibroadcast, gopro
 * **id**: random 4 digit ID to identify request and response
 * **origin**: "drone" | "groundstation" | "gopro"
+* **change**: "db" | "wbc" | "gopro"
 * **settings**: Object with all settings inside. "name1" etc. are the names from the original settingss file
 
 # Sequence Diagramms
