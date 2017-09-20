@@ -68,7 +68,7 @@ MSP commands get sent directly by the communication module. They get addressed d
 ```javascript
 { "destination": 4, 
   "type": "settingssuccess",
-  "origin": "drone"
+  "origin": "drone",
   "id": 4321
 }
 ```
