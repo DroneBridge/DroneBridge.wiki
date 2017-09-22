@@ -5,6 +5,15 @@
 
 This protocol is based on JSON which can be transported using the DroneBridge Raw protocol (Groundstation <--> Drone), DroneBridge USB protocol (App <--> Groundstation) or standard network protocols like UDP (wifi mode or USB tethering)
 
+# Structure
+
+JSON | CRC32
+--- | ---
+
+# CRC32
+
+CRC32 of the entire JSON
+
 # JSON Format
 ## Settings request
 ```javascript
