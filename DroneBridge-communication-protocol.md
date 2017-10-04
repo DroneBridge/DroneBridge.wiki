@@ -9,6 +9,7 @@ This protocol is based on JSON which can be transported using the DroneBridge Ra
 
 JSON | CRC32
 --- | ---
+UTF-8 | 4 bytes
 
 # CRC32
 
