@@ -15,7 +15,7 @@ UTF-8 | 4 bytes
 
 CRC32 of the entire JSON
 
-# JSON Format
+# JSON Format Examples
 ## Settings request
 ```javascript
 { "destination": 1, 
@@ -50,17 +50,38 @@ MSP commands get sent directly by the communication module. They get addressed d
 }
 ```
 
-## Settings change: Wifibroadcast and DroneBridge
+## Settings change: Wifibroadcast
 ```javascript
 { "destination": 2, 
   "type": "settingschange",
-  "change": "db",
+  "change": "wbc",
   "id": 4321,
   "settings":
      {
        "name1": "value4",
        "name2": "value2",
      }
+}
+```
+
+## Settings change: DroneBridge
+```javascript
+{
+  "destination": 2,
+  "type": "settingschange",
+  "change": "db",
+  "id": 4321,
+  "settings": {
+    "TX": {
+      "port_smartphone_comm": "1603",
+      "mode": "m",
+      "communication_id": "aabbccdd"
+    },
+    "RX": {
+      "mode": "m",
+      "communication_id": "aabbccdd"
+    }
+  }
 }
 ```
 
