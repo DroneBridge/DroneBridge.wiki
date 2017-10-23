@@ -1,6 +1,9 @@
 Welcome to the DroneBridge wiki!
 
 # Differences to WBC 1.6 image
+# Packages
+* python3-pip
+* python3
 ## Required python3 packages:
 * psutil
 * serial
