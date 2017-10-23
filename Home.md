@@ -1,12 +1,13 @@
 Welcome to the DroneBridge wiki!
 
 # Differences to WBC 1.6 image
-# Packages
+## Packages
 * python3-pip
 * python3
 ## Required python3 packages:
-* psutil
-* serial
+* python3-psutil
+* python3-serial
+* python3-sysv-ipc
 
 ## Other stuff
 In file `/etc/fstab` change line `/dev/mmcblk0p1  /boot           vfat    defaults,ro             0       2` to `/dev/mmcblk0p1  /boot           vfat    defaults,rw             0       2` to make config files writeable
