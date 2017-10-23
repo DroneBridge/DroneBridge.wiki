@@ -8,6 +8,7 @@ Welcome to the DroneBridge wiki!
 ## Other stuff
 In file `/etc/fstab` change line `/dev/mmcblk0p1  /boot           vfat    defaults,ro             0       2` to `/dev/mmcblk0p1  /boot           vfat    defaults,rw             0       2` to make config files writeable
 
+# Modules overview
 ![IPC](https://raw.githubusercontent.com/seeul8er/DroneBridge/master/wiki/IPC.png)
 
 ![Concept](https://raw.githubusercontent.com/seeul8er/DroneBridge/master/wiki/Concept.png)
