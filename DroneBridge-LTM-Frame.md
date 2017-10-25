@@ -1,6 +1,8 @@
 # DroneBridge LTM-Frame
 
-NOTE: The structure might change in the future so no info is provided yet.
+This LTM frame is inserted by the DroneBridge telemetry module after every LTM status frame. It is 19 bytes long and has the following structure:
 
-
-This frame is inserted by the DroneBridge LTM module and has the following structure:
+| LTM identifier| mode | CPU usage drone| RSSI drone    | RSSI groundstation | damaged blocks (wbc)| lost packets (wbc) | kbitrate (wbc) |
+| ------------- |:----:| :---------:|:-------------:|:---------------------:|:---------:| :----------:|:-------------:|
+| $TY           | UTF-8   | signed  | signed | signed | unsigned | unsigned | unsigned
+| 3 bytes       | 1 byte |        1byte |   1 byte      |      1 byte        |     4 bytes         |   4 bytes | 4 bytes
