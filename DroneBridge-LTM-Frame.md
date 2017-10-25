@@ -4,5 +4,5 @@ This LTM frame is inserted by the DroneBridge telemetry module after every LTM s
 
 | LTM identifier| mode | CPU usage drone| RSSI drone    | RSSI groundstation | damaged blocks (wbc)| lost packets (wbc) | kbitrate (wbc) | crc8 |
 | ------------- |:----:| :---------:|:--------:|:----------:|:---------:| :----------:|:-----:|:------:|
-| $TY           | UTF-8   | signed  | signed | signed | unsigned | unsigned | unsigned | -
+| $TY           | UTF-8   | signed  | signed | signed | unsigned little endian | unsigned little endian | unsigned little endian | -
 | 3 bytes       | 1 byte |        1byte |   1 byte      |      1 byte        |     4 bytes         |   4 bytes | 4 bytes | 1 byte
