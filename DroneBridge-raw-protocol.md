@@ -11,7 +11,7 @@ Radiotapheader | custom IEEE 802.11 header | payload
 
 ### Radiotapheader
 
-Use any that works. You can set the transmission bit rate here. Higher bit rate means less latency and more data but also less range. You can use the on of wifibroadcast e.g.
+Use any that works. You can set the transmission bit rate here (works with Ralink cards only). Higher bit rate means less latency and more data but also less range. You can use the ones of wifibroadcast e.g.
 
 ### Custom IEEE 802.11 header
 
@@ -31,7 +31,7 @@ Field | description
 **version** | `0x01`
 **port** | <ul><li>DB-control: `0x01`</li><li>DB-LTM: `0x02`</li><li>DB-video: `0x03` </li><li>DB-comm: `0x04`</li></ul>   
 **direction** | `0x01` if packet is for drone `0x02` if packet is for groundstation
-**payload length** | Should be clear
+**payload length** | little endian 
 **crc** | crc8 of `[version][port][direction][payload-length]` NOT USED YET
 **sequ. num** | is overwritten anyway
 
