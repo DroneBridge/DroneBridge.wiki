@@ -8,6 +8,7 @@ Welcome to the DroneBridge wiki!
 * python3-psutil
 * python3-serial
 * python3-sysv-ipc
+* python3-netifaces
 
 ## Other stuff
 In file `/etc/fstab` change line `/dev/mmcblk0p1  /boot           vfat    defaults,ro             0       2` to `/dev/mmcblk0p1  /boot           vfat    defaults,rw             0       2` to make config files writeable
