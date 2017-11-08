@@ -1,4 +1,5 @@
-Welcome to the DroneBridge wiki!
+# Beta v0.1 released!
+Check out the installation guide and wifibrodcast wiki
 
 # Differences to WBC 1.6 image
 ## Packages
