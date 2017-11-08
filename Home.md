@@ -1,5 +1,5 @@
 # Beta v0.1 released!
-Check out the installation guide and wifibrodcast wiki
+Check out the installation guide and wifibroadcast wiki
 
 # Differences to WBC 1.6 image
 ## Packages
