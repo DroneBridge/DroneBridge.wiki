@@ -1,7 +1,12 @@
-# Beta v0.1 released!
+# **Beta v0.1 released!**
 **[Download](https://github.com/seeul8er/DroneBridge/releases)**
 
 Check out the installation guide and wifibroadcast wiki
+
+# Modules overview
+![Concept](https://raw.githubusercontent.com/seeul8er/DroneBridge/master/wiki/Concept.png)
+
+![IPC](https://raw.githubusercontent.com/seeul8er/DroneBridge/master/wiki/IPC.png)
 
 # Differences to WBC 1.6 image
 ## Packages
@@ -15,8 +20,3 @@ Check out the installation guide and wifibroadcast wiki
 
 ## Other stuff
 In file `/etc/fstab` change line `/dev/mmcblk0p1  /boot           vfat    defaults,ro             0       2` to `/dev/mmcblk0p1  /boot           vfat    defaults,rw             0       2` to make config files writeable
-
-# Modules overview
-![IPC](https://raw.githubusercontent.com/seeul8er/DroneBridge/master/wiki/IPC.png)
-
-![Concept](https://raw.githubusercontent.com/seeul8er/DroneBridge/master/wiki/Concept.png)
