@@ -1,5 +1,6 @@
 * [Latest Release](https://github.com/seeul8er/DroneBridge/releases)
 * [Installation](https://github.com/seeul8er/DroneBridge/wiki/Installation-Guide)
+* [Android App](https://github.com/seeul8er/DroneBridge/wiki/Android-App)
 * Modules
   * [Telemetry module](https://github.com/seeul8er/DroneBridge/wiki/Telemetry-module)
 * Developer Guide
