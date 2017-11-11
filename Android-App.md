@@ -22,7 +22,7 @@ Insert the SD card into your computer and edit the `wifibroadcast-1.txt` file. S
 
 # The UI
 
-Stay tuned. Explanations will follow!
+![ui elements with explanation](https://github.com/seeul8er/DroneBridge/blob/master/wiki/ui_explain.png)
 
 # Do more!
 Replace your EZ-GUI with the DroneBridge app to monitor your flights. Integrate it into your own projects. Connect Wifi SOCs like ESP32 to your phone and get rid of the Raspberry Pis. All the key protocols and interfaces are open and documented. Make it yours!
