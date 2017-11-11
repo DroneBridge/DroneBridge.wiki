@@ -2,14 +2,14 @@
 While still in beta phase you will need to download the latest DroneBridge App release form links provided in this repository. **Inside your phones settings you must activate "install apps from unknown sources".**
 
 # How to connect to Raspberry Pi?
-You can connect your phone to the raspberry pi via USB-Tethering or Wifi. In urban areas or if you are using the 2.4Ghz band for the long range radio link it is recommended to connect via USB-Tethering.
+You can connect your phone to the raspberry pi via USB-Tethering or Wifi. In urban areas or if you are using the 2.4Ghz band for the long range radio link it is recommended to use USB-Tethering.
 
 ## Set up USB-Tethering
-Power up the groundstation running the latest DroneBridge release. Wait about eight seconds or till you see your wifi adapter blicking. Then connect your phone to the Pi using a USB cable. **Do not connect before or right after power up. This might cause WifiBroadcast to detect it as a USB Stick. The boot sequence may be aborted!**
+Power up the groundstation running the latest DroneBridge release. Wait about eight seconds or till you see your wifi adapter blinking. Then connect your phone to the Pi using a USB cable. **Do not connect before or right after power up. This might cause WifiBroadcast to detect it as a USB Stick. The boot sequence may be aborted!**
 Go to your android wifi settings and find the setting to activate USB-Tethering. Launch the DroneBridge App.
 
 ## Set up Wifi
-To connect via wifi you need to activate the wifi hotspot on the raspberry pi. If your pi does not have a built in wifi module you will need a extra wifi adapter. Only Raspberry Pi 3 has built in wifi. By default the underlying WifiBroadcast will use the built in wifi chip.
+To connect via wifi you need to activate the wifi hotspot on the Raspberry Pi. If your Pi does not have a built in wifi module you will need a extra wifi adapter. Only Raspberry Pi 3 and Pi Zero W have built in wifi. By default the underlying WifiBroadcast will use the built in wifi chip.
 
 ### Using the DroneBridge App
 To activate the wifi hotspot use the DroneBridge app over USB-Tethering and enable `Wifi Hotspot` under `Settings` --> `Wifibroadcast`. **Do not forget to request the current configuration first and then click the save button.**
@@ -25,7 +25,7 @@ Insert the SD card into your computer and edit the `wifibroadcast-1.txt` file. S
 Stay tuned. Explanations will follow!
 
 # Do more!
-Replace your EZ-GUI with the DroneBridge app to monitor your flights. Integrate it into your own projects. Connect Wifi SOCs like ESP32 to your phone and get rid of the raspberry pis. All the key protocols and interfaces are open and documented. Make it yours!
+Replace your EZ-GUI with the DroneBridge app to monitor your flights. Integrate it into your own projects. Connect Wifi SOCs like ESP32 to your phone and get rid of the Raspberry Pis. All the key protocols and interfaces are open and documented. Make it yours!
 
 The DroneBridge app listens for following data:
 
