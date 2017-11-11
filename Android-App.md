@@ -11,6 +11,10 @@ Go to your android wifi settings and find the setting to activate USB-Tethering.
 ## Set up Wifi
 To connect via wifi you need to activate the wifi hotspot on the Raspberry Pi. If your Pi does not have a built in wifi module you will need a extra wifi adapter. Only Raspberry Pi 3 and Pi Zero W have built in wifi. By default the underlying WifiBroadcast will use the built in wifi chip.
 
+SSID: `DroneBridge`
+
+Password: `dronebridge`
+
 ### Using the DroneBridge App
 To activate the wifi hotspot use the DroneBridge app over USB-Tethering and enable `Wifi Hotspot` under `Settings` --> `Wifibroadcast`. **Do not forget to request the current configuration first and then click the save button.**
 
