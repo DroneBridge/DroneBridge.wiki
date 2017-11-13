@@ -1,5 +1,13 @@
-# Installation
-While still in beta phase you will need to download the latest DroneBridge App release form links provided in this repository. **Inside your phones settings you must activate "install apps from unknown sources".**
+# Installation and Requirements
+While still in beta phase you will need to download the latest DroneBridge App release form links provided in this repository.
+
+* Inside your phones settings you must activate "install apps from unknown sources"
+* Phone with min. Android API 21 (Lollipop)
+* Despite massive optimizations this app still is quiet demanding. Low cost phones may display artifacts
+
+Tested Hardware:
+* OnePlus X
+* Sony Xperia Z4 Tablet
 
 # How to connect to Raspberry Pi?
 You can connect your phone to the raspberry pi via USB-Tethering or Wifi. In urban areas or if you are using the 2.4Ghz band for the long range radio link it is recommended to use USB-Tethering.
