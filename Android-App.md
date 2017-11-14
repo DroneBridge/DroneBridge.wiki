@@ -1,5 +1,5 @@
 # Installation and Requirements
-While still in beta phase you will need to download the latest DroneBridge App release form links provided in this repository.
+While still in beta phase you will need to download the latest DroneBridge App release from links provided in this repository.
 
 * Inside your phones settings you must activate "install apps from unknown sources"
 * Phone with min. Android API 21 (Lollipop)
