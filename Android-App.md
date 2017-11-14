@@ -26,17 +26,17 @@ Do I need the provided DroneBridge image for my Raspberry Pi?
 		<tr style="height: 23px;">
 			<td style="height: 23px; width: 164px;" rowspan="3">Function</td>
 			<td style="height: 23px; width: 164.183px;">Video</td>
-			<td style="height: 23px; width: 163.817px;">x</td>
-			<td style="height: 23px; width: 93px;">x</td>
+			<td style="height: 23px; width: 163.817px;">✓</td>
+			<td style="height: 23px; width: 93px;">✓</td>
 		</tr>
 		<tr style="height: 23px;">
 			<td style="height: 23px; width: 163.817px;">LTM Telemetry</td>
-			<td style="height: 23px; width: 93px;">x</td>
+			<td style="height: 23px; width: 93px;">✓</td>
 			<td style="height: 23px; width: 126px;">&nbsp;</td>
 		</tr>
 		<tr style="height: 43px;">
 			<td style="height: 43px; width: 163.817px;">Change Settings<br />(communication module)</td>
-			<td style="height: 43px; width: 93px;">x</td>
+			<td style="height: 43px; width: 93px;">✓</td>
 			<td style="height: 43px; width: 126px;">&nbsp;</td>
 		</tr>
 	</tbody>
