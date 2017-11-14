@@ -17,7 +17,7 @@ Connect the Pi camera module to the raspberry pi that will be on the drone. Make
 
 The telemetry module and android app currently only support LTM telemetry as this is the default for MultiWii.
 
-The Raspberry Pi has one **3.3V** UART port. You can connect this one to a UART on your FC **which also runs on 3.3V** (TX -> RX, RX -> TX). Configure your FC so that it sends MSP or LTM over the serial port. Make sure you change the serial port setting in the DroneBridgeRX.ini file to match the right DroneBridge module with the chosen functionality  (MSP or LTM). Do not use the same port for both! Deactivate the telemetry module if you do use/need it.
+The Raspberry Pi has one **3.3V** UART port. You can connect this one to a UART on your FC **which also runs on 3.3V** (TX -> RX, RX -> TX). Configure your FC so that it sends MSP or LTM over the serial port. Make sure you change the serial port setting in the DroneBridgeRX.ini file to match the right DroneBridge module with the chosen functionality  (MSP or LTM). Do not use the same port for both! Deactivate the telemetry module if you do not use/need it.
 
 ### Example setup using a Raspberry Pi 3 on the drone side
 #### Telemetry
