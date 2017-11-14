@@ -9,6 +9,39 @@ Tested Hardware:
 * OnePlus X
 * Sony Xperia Z4 Tablet
 
+Do I need the provided DroneBridge image for my Raspberry Pi?
+<table style="width: 399px;">
+	<tbody>
+		<tr style="height: 23px;">
+			<td style="height: 23px; width: 164px;">&nbsp;</td>
+			<td style="height: 23px; width: 164.183px;">&nbsp;</td>
+			<td style="height: 23px; width: 256.817px;" colspan="2">Projects image files</td>
+		</tr>
+		<tr style="height: 43px;">
+			<th style="height: 43px; width: 164px;">&nbsp;</th>
+			<th style="height: 43px; width: 164.183px;">&nbsp;</th>
+			<th style="height: 43px; width: 163.817px;">DroneBridge image</th>
+			<th style="height: 43px; width: 93px;">EZ-WifiBroadcast image</th>
+		</tr>
+		<tr style="height: 23px;">
+			<td style="height: 23px; width: 164px;" rowspan="3">Function</td>
+			<td style="height: 23px; width: 164.183px;">Video</td>
+			<td style="height: 23px; width: 163.817px;">x</td>
+			<td style="height: 23px; width: 93px;">x</td>
+		</tr>
+		<tr style="height: 23px;">
+			<td style="height: 23px; width: 163.817px;">LTM Telemetry</td>
+			<td style="height: 23px; width: 93px;">x</td>
+			<td style="height: 23px; width: 126px;">&nbsp;</td>
+		</tr>
+		<tr style="height: 43px;">
+			<td style="height: 43px; width: 163.817px;">Change Settings<br />(communication module)</td>
+			<td style="height: 43px; width: 93px;">x</td>
+			<td style="height: 43px; width: 126px;">&nbsp;</td>
+		</tr>
+	</tbody>
+</table>
+
 # How to connect to Raspberry Pi?
 You can connect your phone to the raspberry pi via USB-Tethering or Wifi. In urban areas or if you are using the 2.4Ghz band for the long range radio link it is recommended to use USB-Tethering.
 
