@@ -37,6 +37,10 @@ Insert the SD card into your computer and edit the `wifibroadcast-1.txt` file. S
 ![ui elements with explanation](https://github.com/seeul8er/DroneBridge/blob/master/wiki/ui_explain.png)
 ![dronebridge settings](https://github.com/seeul8er/DroneBridge/blob/master/wiki/dronebridge_settings.png)
 
+# Displaying video with the standard WifiBroadcast image
+Changing settings with the app and display telemetry data currently only works with the DroneBridge images. If you are just interested in the video feed you can also go with the images provided directly on the [EZ-WifiBroadcast Github page](https://github.com/bortek/EZ-WifiBroadcast/wiki).
+Set `FORWARD_STREAM=raw` and `VIDEO_UDP_PORT=5000` in your `wifibroadcast-1.txt` settings file.
+
 # Do more!
 Replace your EZ-GUI with the DroneBridge app to monitor your flights. Integrate it into your own projects. Connect Wifi SOCs like ESP32 to your phone and get rid of the Raspberry Pis. All the key protocols and interfaces are open and documented. Make it yours!
 
