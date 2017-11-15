@@ -40,7 +40,7 @@ CRC32 of the entire JSON
 }
 ```
 
-## MSP Message
+## MSP Message (deprecated - use port 1607 for raw Mavlink/MSP in future)
 MSP commands get sent directly by the communication module. They get addressed directly to the RX control module
 ```javascript
 { "destination": 1, 
