@@ -24,7 +24,7 @@ Do I need the provided DroneBridge image for my Raspberry Pi?
 			<th style="height: 43px; width: 93px;">EZ-WifiBroadcast image</th>
 		</tr>
 		<tr style="height: 23px;">
-			<td style="height: 23px; width: 164px;" rowspan="3">Function</td>
+			<td style="height: 23px; width: 164px;" rowspan="3">In app function</td>
 			<td style="height: 23px; width: 164.183px;">Video</td>
 			<td style="height: 23px; width: 163.817px;">✓</td>
 			<td style="height: 23px; width: 93px;">✓</td>
