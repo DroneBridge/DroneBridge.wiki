@@ -15,7 +15,7 @@ Do I need the provided DroneBridge image for my Raspberry Pi?
 		<tr style="height: 23px;">
 			<td style="height: 23px; width: 164px;">&nbsp;</td>
 			<td style="height: 23px; width: 164.183px;">&nbsp;</td>
-			<td style="height: 23px; width: 256.817px;" colspan="2">Projects image files</td>
+			<td style="height: 23px; width: 256.817px;" colspan="2">supported by project image file</td>
 		</tr>
 		<tr style="height: 43px;">
 			<th style="height: 43px; width: 164px;">&nbsp;</th>
