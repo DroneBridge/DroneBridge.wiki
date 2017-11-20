@@ -3,6 +3,11 @@
 
 Check out the installation guide and wifibroadcast wiki
 
+# Blackbox
+Note: MavLink & MSP uplink still missing
+
+![Blackbox](https://github.com/seeul8er/DroneBridge/blob/master/wiki/Blackbox.png)
+
 # Modules overview
 ![Concept](https://raw.githubusercontent.com/seeul8er/DroneBridge/master/wiki/Concept.png)
 
