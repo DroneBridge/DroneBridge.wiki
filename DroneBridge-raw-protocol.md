@@ -29,7 +29,7 @@ Field | description
 **comm id** | Has to be the same on drone and groundstation. To determine for whom the packet is
 **src. mac** | use the mac of sending interface. Nowhere used yet
 **version** | `0x01`
-**port** | <ul><li>DB-control: `0x01`</li><li>DB-LTM: `0x02`</li><li>DB-video: `0x03` </li><li>DB-comm: `0x04`</li></ul>   
+**port** | <ul><li>DB-control: `0x01`</li><li>DB-LTM: `0x02`</li><li>DB-video: `0x03` </li><li>DB-comm: `0x04`</li><li>DB-proxy: `0x05`</li><li>DB-status: `0x06`</li></ul>   
 **direction** | `0x01` if packet is for drone `0x02` if packet is for groundstation
 **payload length** | little endian 
 **crc** | crc8 of `[version][port][direction][payload-length]` NOT USED YET
