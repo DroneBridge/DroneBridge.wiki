@@ -6,4 +6,4 @@
 * Developer Guide
   * [DroneBridge raw protocol](https://github.com/seeul8er/DroneBridge/wiki/DroneBridge-raw-protocol)
   * [DroneBridge communication protocol](https://github.com/seeul8er/DroneBridge/wiki/DroneBridge-communication-protocol)
-  * [DroneBridge LTM Frame](https://github.com/seeul8er/DroneBridge/wiki/DroneBridge-LTM-Frame)
+  * [DroneBridge status protocol](https://github.com/seeul8er/DroneBridge/wiki/DroneBridge-LTM-Frame)
