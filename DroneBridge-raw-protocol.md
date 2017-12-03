@@ -1,7 +1,6 @@
 # DroneBridge raw protocol
 
 This protocol is used for long range communication in monitor mode. Please note that it differs from the protocol used in wifibroadcast. However the basic idea behind it is the same.
-DroneBridge uses 802.11 data frames with Ralink cards and beacon frames with Atheros cards to communicate.
 The protocol allows simple plug & fly as no configuration is needed. Changing the `comm id` is required if multiple pilots want to use the same frequency.
 
 <h2>Protocol structure (v1 and v2)</h2>
@@ -34,7 +33,7 @@ field | description
 
 <h3>DroneBridge raw protocol v1 custom header (deprecated - use v2!)</h3>
 
-It is a IEEE 802.11 data/beacon frame format with different meaning of the bytes
+It is a IEEE 802.11 data/beacon frame format with different meaning of the bytes. DroneBridge raw v1 uses 802.11 data frames with Ralink cards and beacon frames with Atheros cards to communicate.
 
 FCF | odd | direction | comm id | src. mac | version | port | direction | payload length | crc | Seq. num
 :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---:
