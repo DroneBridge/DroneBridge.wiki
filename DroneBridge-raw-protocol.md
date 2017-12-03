@@ -19,7 +19,7 @@ FCF | direction | comm id | port | payload length | seq. number
 :---: | :---: | :---: | :---: | :---: | :---:
 4 bytes | 1 byte | 1 byte | 1 byte | 2 bytes | 1 byte
 
-Everything is unsigned and big endian. 1 byte = 8 bit.
+Everything is unsigned and little endian. 1 byte = 8 bit.
 
 field | description
 :---: | :---:
@@ -27,7 +27,7 @@ field | description
 **direction** | <ul><li>`0x01` if packet is for drone</li><li>`0x03` if packet is for groundstation</li></ul>
 **comm id** | Has to be the same on drone and groundstation. Associates drone with groundstation
 **port** | <ul><li>DB-control: `0x01`</li><li>DB-telemetry: `0x02`</li><li>DB-video: `0x03` </li><li>DB-communication: `0x04`</li><li>DB-status: `0x05`</li><li>DB-proxy: `0x06`</li><li>DB-RC: `0x07`</li></ul>
-**payload length** | big endian
+**payload length** | little endian
 **sequence number** | increases with every frame sent to same port. Used to make software diversity possible.
 
 
