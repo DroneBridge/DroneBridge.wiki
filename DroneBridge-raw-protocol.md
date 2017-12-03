@@ -23,7 +23,7 @@ Everything is unsigned and big endian. 1 byte = 8 bit.
 
 field | description
 :---: | :---:
-**FCF+Duration** | <ul><li>**RTS frame: `0x80 0x00 0x00 0x00` (default)**</li><li>data frame: `0x08 0x00 0x00 0x00` (for CTS protection)</li></ul>
+**FCF+Duration** | <ul><li>**RTS frame: `0xb4 0x00 0x00 0x00` (default)**</li><li>data frame: `0x08 0x00 0x00 0x00` (for CTS protection)</li></ul>
 **direction** | <ul><li>`0x01` if packet is for drone</li><li>`0x03` if packet is for groundstation</li></ul>
 **comm id** | Has to be the same on drone and groundstation. Associates drone with groundstation
 **port** | <ul><li>DB-control: `0x01`</li><li>DB-telemetry: `0x02`</li><li>DB-video: `0x03` </li><li>DB-communication: `0x04`</li><li>DB-status: `0x05`</li><li>DB-proxy: `0x06`</li><li>DB-RC: `0x07`</li></ul>
