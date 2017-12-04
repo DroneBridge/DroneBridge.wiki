@@ -12,7 +12,7 @@ Using the DroneBridge RC protocol has the advantage of being lighter and thus ca
 12 channels | crc
 :---:|:---:
 10bit/channel (values from 0-1000)| CRC8-DVB-S2 of all channel data
-15 bytes | 1 byte
+15 bytes Little-Endian | 1 byte
 
 ### Example
 A valid RC message could look like this with desired channel values of 1500. Note that we are sending a value of 500 with the RC protocol. The control module adds 1000 to every DB-RC value before creating the MSP/MAVLink message.
