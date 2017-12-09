@@ -14,8 +14,11 @@ Using the DroneBridge RC protocol has the advantage of being lighter and thus ca
 10bit/channel (values from 0-1000)| CRC-8K/3 of all channel data
 120 bit bytes Little-Endian | 8 bit
 
-CRC-8K/3 is defined as: --width 8 --poly 0xA6 --reflect-in False --xor-in 0x00 --reflect-out False --xor-out 0x00
+CRC-8K/3 is defined as: 
+`--width 8 --poly 0xA6 --reflect-in False --xor-in 0x00 --reflect-out False --xor-out 0x00`
+
 It has a HD3 up to word lengths of 247 bit.
+
 In the future a 16bit CRC with polynomial 0x9eb2 would deliver HD6 up to 135 bit word length. Further research must show how down link packet loss is affected by longer RC messages and if HD6 is necessary to guaranty a secure RC link.
 
 ### Example
