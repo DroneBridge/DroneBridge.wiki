@@ -24,7 +24,9 @@ In the future a 16bit CRC with polynomial 0x9eb2 would deliver HD6 up to 135 bit
 ### Example
 A valid RC message could look like this with desired channel values of 1500. Note that we are sending a value of 500 with the RC protocol. The control module adds 1000 to every DB-RC value before creating the MSP/MAVLink message.
 
-`TODO: add example here!`
+`0xf4 0xd1 0x47 0x1f 0x7d 0xf4 0xd1 0x47 0x1f 0x7d 0xf4 0xd1 0x47 0x1f 0x7d 0xC0`
+
+Where `0xC0` is the crc and `0xf4 0xd1` contains RC channel 1/2 data
 
 ## Integration
 
