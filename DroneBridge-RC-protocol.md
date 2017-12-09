@@ -11,8 +11,12 @@ Using the DroneBridge RC protocol has the advantage of being lighter and thus ca
 ### Specification
 12 channels | crc
 :---:|:---:
-10bit/channel (values from 0-1000)| CRC8-DVB-S2 of all channel data
-15 bytes Little-Endian | 1 byte
+10bit/channel (values from 0-1000)| CRC-8K/3 of all channel data
+120 bit bytes Little-Endian | 8 bit
+
+CRC-8K/3 is defined as: --width 8 --poly 0xA6 --reflect-in False --xor-in 0x00 --reflect-out False --xor-out 0x00
+It has a HD3 up to word lengths of 247 bit.
+In the future a 16bit CRC with polynomial 0x9eb2 would deliver HD6 up to 135 bit word length. Further research must show how down link packet loss is affected by longer RC messages and if HD6 is necessary to guaranty a secure RC link.
 
 ### Example
 A valid RC message could look like this with desired channel values of 1500. Note that we are sending a value of 500 with the RC protocol. The control module adds 1000 to every DB-RC value before creating the MSP/MAVLink message.
