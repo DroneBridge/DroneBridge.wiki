@@ -1,4 +1,4 @@
-# DroneBridge Status-Frame
+# DroneBridge system-status message
 
 This frame is generated and sent by the status module as a UDP packet to port 1608. It is 20 bytes long and has the following structure:
 
@@ -7,7 +7,7 @@ This frame is generated and sent by the status module as a UDP packet to port 16
 | $D    |   1   | UTF-8   | signed  | signed | signed | unsigned little endian | unsigned little endian | unsigned little endian | -
 | 2 bytes    | 1 byte   | 1 byte |        1byte |   1 byte      |      1 byte        |     4 bytes         |   4 bytes | 4 bytes | 1 byte
 
-# DroneBridge RC-Frame
+# DroneBridge RC-status message
 
 Gets the RC-Channel values from control module (groundstation). The values are in between 1000 and 2000. These are the values right before they get transformed to DroneBridge RC protocol so calibration issues can be detected!
 
