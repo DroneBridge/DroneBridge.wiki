@@ -1,19 +1,19 @@
 **Milestones for past and upcoming releases:**
 
 ## Beta v0.3
-* (✔) Based on Wifibroadcast 1.6RC2
-* (✔) support LTM and MAVLink telemetry over telemetry module
-* (✔) support LTM and MAVLink telemetry in DroneBridge Android app over same port
-* (✔) Auto detection on telemetry type in telemetry module (MAVLink stream and LTM packet wise)
-* (wip) Implementation of DroneBridge RC protocol
+* ✔ Based on Wifibroadcast 1.6RC2
+* ✔ support LTM and MAVLink telemetry over telemetry module
+* ✔ support LTM and MAVLink telemetry in DroneBridge Android app over same port
+* ✔ Auto detection on telemetry type in telemetry module (MAVLink stream and LTM packet wise)
+* ✔ Implementation of DroneBridge RC protocol
 * (wip) Status module sends status-frames and rc-channel-frames to Android app
 * (x) Android app can display RC values from MAVLink telemetry and rc-channel-frames from status module
-* (✔) Full move to DroneBridge raw protocol v2
-* (wip) Control module on drone sends received packet count (RC related) to status module
-* (wip) Control module has two open raw ports: One for MAVLink/MSP up/downlink and for DroneBridge RC messages
-* (✔) Creating libcommon: A library doing all the raw protocol related stuff for faster development
-* (✔) Full move to libcommon with all modules implemented in C
-* (x) Implementation of MAVLink v1 & v2 for RC to control MAVLink based drone with control module
+* ✔ Full move to DroneBridge raw protocol v2
+* ✔ Control module on drone sends received packet count (RC related) to status module
+* ✔ Control module has two open raw ports: One for MAVLink/MSP up/downlink and for DroneBridge RC messages
+* ✔ Creating libcommon: A library doing all the raw protocol related stuff for faster development
+* ✔ Full move to libcommon with all modules implemented in C
+* MAVLink RC override is very much not recommended. Alternative protocol like SBUS might needs to be implemented. Allows for more channels
 
 ## Beta v0.4
 * Make all UDP ports configurable
