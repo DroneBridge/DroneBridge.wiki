@@ -32,3 +32,4 @@
 * Allow for RC overrides on DroneBridge control module.
 * Implement head tracking module that uses RC overwrite
 * Implement head tracking in Android app and send data to head tracking module
+* Allow DroneBridge to start in "Desktop-Mode" on ground pi to use with mwptools (iNAV) or QGroundControl, AMP Planner 2 UgCS (MAVLInk)
