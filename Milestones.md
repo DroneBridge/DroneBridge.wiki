@@ -7,29 +7,30 @@
 * ✔ Auto detection on telemetry type in telemetry module (MAVLink stream and LTM packet wise)
 * ✔ Implementation of DroneBridge RC protocol
 * (wip) Status module sends status-frames and rc-channel-frames to Android app
-* (x) Android app can display RC values from MAVLink telemetry and rc-channel-frames from status module
+* (wip) Android app can display RC values from MAVLink telemetry and rc-channel-frames from status module
 * ✔ Full move to DroneBridge raw protocol v2
 * ✔ Control module on drone sends received packet count (RC related) to status module
 * ✔ Control module has two open raw ports: One for MAVLink/MSP up/downlink and for DroneBridge RC messages
 * ✔ Creating libcommon: A library doing all the raw protocol related stuff for faster development
 * ✔ Full move to libcommon with all modules implemented in C
 * MAVLink RC override is very much not recommended. Alternative protocol like SBUS might needs to be implemented. Allows for more channels
+* (wip) Allow to request individual settings (DB, wbc) using the DroneBridge communication protocol --> smaller packets, less traffic and better control
 
 ## Beta v0.4
 * Make all UDP ports configurable
+* Make it easier/more convenient to calibrate the RC. Use of jscal-store & jscal-restore. Make it possible to init calibration from DroneBridge app. No jscal -s command required anymore. But keep it so users can execute other cool stuff on RC init like remapping of channels etc.
 * Implement telemetry module (air and ground) in C for less CPU usage
 * Implement DroneBridge proxy module to manage MSP/MAVLink messages between raw and UDP interface
 * MSP/MAVLink transparent up and downlink using control module and proxy module
 * Allow to easily configure serial port setup and module setup via the Android app and the communication module
 * Support MAVLink over only one serial port (telemetry, rc, commands over one module and serial port) using control module
-* Allow to request individual settings (DB, wbc) using the DroneBridge communication protocol --> smaller packets, less traffic and better control
+* Allow for RC overrides on DroneBridge control module. Override messages are received by status module and written to corresponding shared memory
 
 ## Beta v0.5 and later...
 * Implement diversity reception on all ground modules
 * Create a less CPU intensive OSD that looks nicer and is optimized for aerial photography. Use it instead of WBC OSD
 * Allow the creation of missions for iNAV and MAVLink in the Android app
 * Upload and verify missions
-* Allow for RC overrides on DroneBridge control module.
 * Implement head tracking module that uses RC overwrite
 * Implement head tracking in Android app and send data to head tracking module
 * Allow DroneBridge to start in "Desktop-Mode" on ground pi to use with mwptools (iNAV) or QGroundControl, AMP Planner 2 UgCS (MAVLInk)
