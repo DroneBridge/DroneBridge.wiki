@@ -16,12 +16,37 @@ UTF-8 | 4 bytes
 CRC32 of the entire JSON
 
 # JSON Format Examples
-## Settings request
+## General settings request (deprecated - use specific settings request)
+Return a standard set of settings
 ```javascript
 { "destination": 1, 
   "type": "settingsrequest",
-  "request": "dronebridge",
+  "request": "wbc",
   "id": 1234
+}
+```
+
+## Specific settings request
+```javascript
+{ "destination": 1, 
+  "type": "settingsrequest",
+  "request": "wbc",
+  "id": 1234,
+  "settings": {
+    "wbc": ["communication_id", "en_control"],
+  }
+}
+```
+
+```javascript
+{ "destination": 2, 
+  "type": "settingsrequest",
+  "request": "db",
+  "id": 1234,
+  "settings": {
+    "Air": ["communication_id", "en_control"],
+    "Ground": ["communication_id", "en_tel"]
+  }
 }
 ```
 
@@ -29,7 +54,21 @@ CRC32 of the entire JSON
 ```javascript
 { "destination": 4, 
   "type": "settingsresponse",
-  "response": "dronebridge",
+  "response": "wbc",
+  "origin": "groundstation",
+  "id": 1234,
+  "settings":
+     {
+       "name1": "value1",
+       "name2": "value2",
+     }
+}
+```
+
+```javascript
+{ "destination": 4, 
+  "type": "settingsresponse",
+  "response": "db",
   "origin": "drone",
   "id": 1234,
   "settings":
@@ -41,7 +80,7 @@ CRC32 of the entire JSON
 ```
 
 ## MSP Message (deprecated - use port 1607 for raw Mavlink/MSP in future)
-MSP commands get sent directly by the communication module. They get addressed directly to the RX control module
+MSP commands get sent directly by the communication module. They get addressed directly to the Air control module
 ```javascript
 { "destination": 1, 
   "type": "mspcommand",
@@ -72,14 +111,14 @@ MSP commands get sent directly by the communication module. They get addressed d
   "change": "db",
   "id": 4321,
   "settings": {
-    "TX": {
+    "Ground": {
       "port_smartphone_comm": "1603",
       "mode": "m",
-      "communication_id": "aabbccdd"
+      "communication_id": "111"
     },
-    "RX": {
+    "Air": {
       "mode": "m",
-      "communication_id": "aabbccdd"
+      "communication_id": "111"
     }
   }
 }
@@ -106,12 +145,12 @@ MSP commands get sent directly by the communication module. They get addressed d
 
 ## Fields
 * **destination**: Who should process the JSON? --> 1 for groundstation only; 2 for groundstation and drone; 3 for GoPro, 4 for app
-* **request**: What settings are requested? Choose: dronebridge, wifibroadcast, gopro
-* **response**: What settings are included? Choose: dronebridge, wifibroadcast, gopro
+* **request**: What settings are requested? Choose: db, wbc, gp
+* **response**: What settings are included? Choose: db, wbc, gp
 * **id**: random 4 digit ID to identify request and response
 * **origin**: "drone" | "groundstation" | "gopro"
 * **change**: "db" | "wbc" | "gopro"
-* **settings**: Object with all settings inside. "name1" etc. are the names from the original settingss file
+* **settings**: Object with all settings inside. "name1" etc. are the names from the original settings file
 
 # Sequence Diagramms
 ![Settings Request Sequence Diagramm](https://raw.githubusercontent.com/seeul8er/DroneBridge/master/wiki/Comm_Sequence_SettingsRequest.jpg)
