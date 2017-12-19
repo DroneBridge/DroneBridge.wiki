@@ -33,7 +33,7 @@ Return a standard set of settings
   "request": "wbc",
   "id": 1234,
   "settings": {
-    "wbc": ["communication_id", "en_control"],
+    "wbc": ["communication_id", "en_control"]
   }
 }
 ```
@@ -60,7 +60,7 @@ Return a standard set of settings
   "settings":
      {
        "name1": "value1",
-       "name2": "value2",
+       "name2": "value2"
      }
 }
 ```
@@ -74,7 +74,7 @@ Return a standard set of settings
   "settings":
      {
        "name1": "value1",
-       "name2": "value2",
+       "name2": "value2"
      }
 }
 ```
@@ -98,7 +98,7 @@ MSP commands get sent directly by the communication module. They get addressed d
   "settings":
      {
        "name1": "value4",
-       "name2": "value2",
+       "name2": "value2"
      }
 }
 ```
