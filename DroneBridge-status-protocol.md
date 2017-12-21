@@ -4,7 +4,7 @@ This frame is generated and sent by the status module as a UDP packet to port 16
 
 | identifier| message id | mode | RC ~(lost_packets)/s | RSSI drone    | RSSI groundstation | damaged blocks (wbc)| lost packets (wbc) | kbitrate (wbc) | crc8 |
 | :-------------: |:----: |:----:| :---------:|:--------:|:----------:|:---------:| :----------:|:-----:|:------:|
-| $D    |   1   | UTF-8   | signed  | signed | signed | unsigned little endian | unsigned little endian | unsigned little endian | -
+| $D    |   1   | UTF-8   | unsigned  | signed | signed | unsigned little endian | unsigned little endian | unsigned little endian | -
 | 2 bytes    | 1 byte   | 1 byte |        1byte |   1 byte      |      1 byte        |     4 bytes         |   4 bytes | 4 bytes | 1 byte
 
 # DroneBridge RC-status message
