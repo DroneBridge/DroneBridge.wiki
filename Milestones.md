@@ -25,6 +25,7 @@
 * Allow to easily configure serial port setup and module setup via the Android app and the communication module
 * Support MAVLink over only one serial port (telemetry, rc, commands over one module and serial port) using control module
 * Allow for RC overrides on DroneBridge control module. Override messages are received by status module and written to corresponding shared memory
+* (Allow to select video source on drone: Pi camera & UVC (like the easycap))
 
 ## Beta v0.5 and later...
 * Implement diversity reception on all ground modules
