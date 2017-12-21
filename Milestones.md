@@ -6,15 +6,15 @@
 * ✔ support LTM and MAVLink telemetry in DroneBridge Android app over same port
 * ✔ Auto detection on telemetry type in telemetry module (MAVLink stream and LTM packet wise)
 * ✔ Implementation of DroneBridge RC protocol
-* (wip) Status module sends status-frames and rc-channel-frames to Android app
-* (wip) Android app can display RC values from MAVLink telemetry and rc-channel-frames from status module
+* ✔ Status module sends status-frames and rc-channel-frames to Android app
+* ✔ Android app can display RC values from MAVLink telemetry and rc-channel-frames from status module
 * ✔ Full move to DroneBridge raw protocol v2
 * ✔ Control module on drone sends received packet count (RC related) to status module
 * ✔ Control module has two open raw ports: One for MAVLink/MSP up/downlink and for DroneBridge RC messages
 * ✔ Creating libcommon: A library doing all the raw protocol related stuff for faster development
 * ✔ Full move to libcommon with all modules implemented in C
 * MAVLink RC override is very much not recommended. Alternative protocol like SBUS might needs to be implemented. Allows for more channels
-* (wip) Allow to request individual settings (DB, wbc) using the DroneBridge communication protocol --> smaller packets, less traffic and better control
+* ✔ Allow to request individual settings (DB, wbc) using the DroneBridge communication protocol --> smaller packets, less traffic and better control
 
 ## Beta v0.4
 * Make all UDP ports configurable
