@@ -1,6 +1,6 @@
 **Milestones for past and upcoming releases:**
 
-## Beta v0.3 (released 24.12.2017)
+## Beta v0.3 (release delayed due to MSP-RC bug :( )
 * ✔ Based on Wifibroadcast 1.6RC2
 * ✔ support LTM and MAVLink telemetry over telemetry module
 * ✔ support LTM and MAVLink telemetry in DroneBridge Android app over same port
