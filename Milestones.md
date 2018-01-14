@@ -1,6 +1,6 @@
 **Milestones for past and upcoming releases:**
 
-## Beta v0.3 (release delayed due to MSP-RC bug :( )
+## Beta v0.3
 * ✔ Based on Wifibroadcast 1.6RC2
 * ✔ support LTM and MAVLink telemetry over telemetry module
 * ✔ support LTM and MAVLink telemetry in DroneBridge Android app over same port
@@ -15,23 +15,23 @@
 * ✔ Full move to libcommon with all modules implemented in C
 * MAVLink RC override is very much not recommended. Alternative protocol like SBUS might needs to be implemented. Allows for more channels
 * ✔ Allow to request individual settings (DB, wbc) using the DroneBridge communication protocol --> smaller packets, less traffic and better control
+* ✔ Implement DroneBridge proxy module to manage MSP/MAVLink messages between raw and UDP interface
+* ✔ MSP/MAVLink transparent up and downlink using control module and proxy module
 
 ## Beta v0.4
 * Make all UDP ports configurable
 * Make it easier/more convenient to calibrate the RC. Use of jscal-store & jscal-restore. Make it possible to init calibration from DroneBridge app. No jscal -s command required anymore. But keep it so users can execute other cool stuff on RC init like remapping of channels etc.
 * Implement telemetry module (air and ground) in C for less CPU usage
-* Implement DroneBridge proxy module to manage MSP/MAVLink messages between raw and UDP interface
-* MSP/MAVLink transparent up and downlink using control module and proxy module
 * Allow to easily configure serial port setup and module setup via the Android app and the communication module
 * Support MAVLink over only one serial port (telemetry, rc, commands over one module and serial port) using control module
 * Allow for RC overrides on DroneBridge control module. Override messages are received by status module and written to corresponding shared memory
-* Allow to select video source on drone and phone: Pi camera or UVC (easycap) (directly to phone or to AirPi)
 
 ## Beta v0.5 and later...
 * Implement diversity reception on all ground modules
+* Upload and verify missions
+* Allow to select video source on drone and phone: Pi camera or UVC (easycap) (directly to phone or to AirPi)
 * Create a less CPU intensive OSD that looks nicer and is optimized for aerial photography. Use it instead of WBC OSD
 * Allow the creation of missions for iNAV and MAVLink in the Android app
-* Upload and verify missions
 * Implement head tracking module that uses RC overwrite
 * Implement head tracking in Android app and send data to head tracking module
 * Allow DroneBridge to start in "Desktop-Mode" on ground pi to use with mwptools (iNAV) or QGroundControl, AMP Planner 2 UgCS (MAVLInk)
