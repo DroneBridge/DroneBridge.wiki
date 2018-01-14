@@ -15,9 +15,6 @@ The current concept of how the modules will communicate with each other in beta 
 
 The Raspberry Pi only possesses one UART. A second serial connection can be made using USB to serial. Many flight controllers have a built in USB to serial port that can be used for this purpose. With MAVLink based flight controllers it will be possible to do all the communication (telemetry, missions, RC) with just one serial port connected to the Pi. The control module will then take over the entire communication with the flight controller. The telemetry module gets deactivated.
 
-# Inter process communication
-![IPC](https://raw.githubusercontent.com/seeul8er/DroneBridge/master/wiki/IPC.png)
-
 # Differences to WBC 1.6 image
 ## Packages
 * python3-pip
