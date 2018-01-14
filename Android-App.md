@@ -93,9 +93,9 @@ The DroneBridge app listens for following data:
     <td class="tg-baqh">raw H264 stream<br></td>
   </tr>
   <tr>
-    <td class="tg-baqh">LTM Telemetry<br></td>
+    <td class="tg-baqh">LTM Telemetry<br>MAVLink telemetry</td>
     <td class="tg-baqh">1604</td>
     <td class="tg-baqh">UDP</td>
-    <td class="tg-baqh">one LTM frame per packet<br></td>
+    <td class="tg-baqh">one LTM frame per packet<br>constant MAVLink stream</td>
   </tr>
 </table>
