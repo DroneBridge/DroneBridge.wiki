@@ -5,6 +5,7 @@
 * Modules
   * [Telemetry module](https://github.com/seeul8er/DroneBridge/wiki/Telemetry-module)
   * [Control module](https://github.com/seeul8er/DroneBridge/wiki/Control-module)
+  * [Proxy module](https://github.com/seeul8er/DroneBridge/wiki/Proxy-module)
 * Developer Guide
   * [DroneBridge raw protocol](https://github.com/seeul8er/DroneBridge/wiki/DroneBridge-raw-protocol)
   * [DroneBridge communication protocol](https://github.com/seeul8er/DroneBridge/wiki/DroneBridge-communication-protocol)
