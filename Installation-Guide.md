@@ -29,7 +29,7 @@ The Raspberry Pi has one **3.3V** UART port. You can connect this one to a UART 
 To be able to use the control module or to send any MSP command to the FC using DroneBridge you need to set up a interface used by the control module. As there is only one UART on the Pi it is recommended you **connect to your FC via USB**. Most F3/F4/F7 flight controllers come with a micro USB connector which is by default configured as a MSP UART to change settings via the different configurators. Just get a micro USB cable and connect the FC to your Pi. Change setting `interface_MSP` in `/boot/DroneBridgeRX.ini` to `/dev/ttyACM0`. Which should be the default setting.
 **The FC usually gets powered by USB so do not connect any other power source to the FC.**
 
-# Using multiple wifi cards (diversity)
+# Using multiple wifi cards
 DroneBridge just as WifiBroadcast allows the use of more than one wifi adapter. Check out the EZ-WifiBroadcast Project for further information.
 
 **Beware: This feature is untested.**
@@ -37,3 +37,5 @@ DroneBridge just as WifiBroadcast allows the use of more than one wifi adapter. 
 In the DroneBridge configuration files you can specify `interface_selection`. Set it to `auto` and one wifi adapter is automatically selected for all modules.
 
 Set `interface_selection` to `manual` and you can specify an interface for every module. So you can e.g. use one wifi stick for video and telemetry and the other one for RC. You can even set them to different frequencies to avoid packet loss and bad video. To change the interface for the control module e.g. set `interface_control=18a6f716a511` where `18a6f716a511` is the MAC address of the interface to be used. To change the frequency you need to edit the wifibroadcast settings. Visit [WifiBroadcast config options](https://github.com/bortek/EZ-WifiBroadcast/wiki/Configuration-options)
+
+PLEASE NOTE: As of release v0.3 DroneBridge modules do not support diversity reception!
