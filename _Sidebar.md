@@ -2,6 +2,7 @@
 * [Installation](https://github.com/seeul8er/DroneBridge/wiki/Installation-Guide)
 * [Android App](https://github.com/seeul8er/DroneBridge/wiki/Android-App)
 * [Milestones](https://github.com/seeul8er/DroneBridge/wiki/Milestones)
+* [mwptools (iNAV mission editor)](https://github.com/seeul8er/DroneBridge/wiki/Using-mwptools-with-DroneBridge)
 * Modules
   * [Telemetry module](https://github.com/seeul8er/DroneBridge/wiki/Telemetry-module)
   * [Control module](https://github.com/seeul8er/DroneBridge/wiki/Control-module)
