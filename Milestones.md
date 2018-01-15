@@ -17,21 +17,21 @@
 * ✔ Allow to request individual settings (DB, wbc) using the DroneBridge communication protocol --> smaller packets, less traffic and better control
 * ✔ Implement DroneBridge proxy module to manage MSP/MAVLink messages between raw and UDP interface
 * ✔ MSP/MAVLink transparent up and downlink using control module and proxy module
+* ✔ Support MAVLink over only one serial port (telemetry, rc, commands over one module and serial port) using control module
 
 ## Beta v0.4
 * Make all UDP ports configurable
 * Make it easier/more convenient to calibrate the RC. Use of jscal-store & jscal-restore. Make it possible to init calibration from DroneBridge app. No jscal -s command required anymore. But keep it so users can execute other cool stuff on RC init like remapping of channels etc.
 * Implement telemetry module (air and ground) in C for less CPU usage
 * Allow to easily configure serial port setup and module setup via the Android app and the communication module
-* Support MAVLink over only one serial port (telemetry, rc, commands over one module and serial port) using control module
 * Allow for RC overrides on DroneBridge control module. Override messages are received by status module and written to corresponding shared memory
 
 ## Beta v0.5 and later...
 * Implement diversity reception on all ground modules
-* Upload and verify missions
+* Upload and verify missions using android app
 * Allow to select video source on drone and phone: Pi camera or UVC (easycap) (directly to phone or to AirPi)
 * Create a less CPU intensive OSD that looks nicer and is optimized for aerial photography. Use it instead of WBC OSD
 * Allow the creation of missions for iNAV and MAVLink in the Android app
 * Implement head tracking module that uses RC overwrite
-* Implement head tracking in Android app and send data to head tracking module
+* Implement head tracking in Android app and send data to head tracking module and allows for VR goggles to be used
 * Allow DroneBridge to start in "Desktop-Mode" on ground pi to use with mwptools (iNAV) or QGroundControl, AMP Planner 2 UgCS (MAVLInk)
