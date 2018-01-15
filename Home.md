@@ -8,7 +8,7 @@ Check out the installation guide and wifibroadcast wiki
 ![Blackbox](https://github.com/seeul8er/DroneBridge/blob/master/wiki/Blackbox.png)
 
 # Modules overview
-The current concept of how the modules will communicate with each other in beta v0.3.
+How the modules communicate with each other in beta v0.3+.
 
 ![modules communication](https://github.com/seeul8er/DroneBridge/blob/nightly/wiki/Modules.png)
 
