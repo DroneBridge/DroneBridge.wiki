@@ -13,14 +13,15 @@
 * ✔ Control module has two open raw ports: One for MAVLink/MSP up/downlink and for DroneBridge RC messages
 * ✔ Creating libcommon: A library doing all the raw protocol related stuff for faster development
 * ✔ Full move to libcommon with all modules implemented in C
-* MAVLink RC override is very much not recommended. Alternative protocol like SBUS might needs to be implemented. Allows for more channels
 * ✔ Allow to request individual settings (DB, wbc) using the DroneBridge communication protocol --> smaller packets, less traffic and better control
 * ✔ Implement DroneBridge proxy module to manage MSP/MAVLink messages between raw and UDP interface
 * ✔ MSP/MAVLink transparent up and downlink using control module and proxy module
 * ✔ Support MAVLink over only one serial port (telemetry, rc, commands over one module and serial port) using control module
+* ✔ Make all UDP ports configurable
+* ✔ Add RC via SUMD option to control module for use with MAVLink FCs: --> [DB_RC] --> control module --> [SUMD] --> FC
 
 ## Beta v0.4
-* Make all UDP ports configurable
+
 * Make it easier/more convenient to calibrate the RC. Use of jscal-store & jscal-restore. Make it possible to init calibration from DroneBridge app. No jscal -s command required anymore. But keep it so users can execute other cool stuff on RC init like remapping of channels etc.
 * Implement telemetry module (air and ground) in C for less CPU usage
 * Allow to easily configure serial port setup and module setup via the Android app and the communication module
