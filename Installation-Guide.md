@@ -26,7 +26,7 @@ The Raspberry Pi has one **3.3V** UART port. You can connect this one to a UART 
 ![pi 3 header](https://images.computerfrage.net/media/fragen/bilder/raspberry-pi-model-b-vergleichbare-pins/0_original.jpg?v=1408441560000)
 
 #### RC/MSP/control module
-To be able to use the control module or to send any MSP command to the FC using DroneBridge you need to set up a interface used by the control module. As there is only one UART on the Pi it is recommended you **connect to your FC via USB**. Most F3/F4/F7 flight controllers come with a micro USB connector which is by default configured as a MSP UART to change settings via the different configurators. Just get a micro USB cable and connect the FC to your Pi. Change setting `interface_MSP` in `/boot/DroneBridgeRX.ini` to `/dev/ttyACM0`. Which should be the default setting.
+To be able to use the control module or to send any MSP command to the FC using DroneBridge you need to set up a interface used by the control module. As there is only one UART on the Pi it is recommended you **connect to your FC via USB**. If you need more than one UART you can also connect a FTDI adapter to your air Pi. This is recommended if you want to use SUMD as RC link to FC. Most F3/F4/F7 flight controllers come with a micro USB connector which is by default configured as a MSP UART to change settings via the different configurators. Just get a micro USB cable and connect the FC to your Pi. Change setting `interface_MSP` in `/boot/DroneBridgeRX.ini` to `/dev/ttyACM0`. Which should be the default setting.
 **The FC usually gets powered by USB so do not connect any other power source to the FC.**
 
 # Using multiple wifi cards
