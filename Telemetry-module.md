@@ -1,5 +1,5 @@
 # How to activate?
-**Currently the DroneBridge app is not able to process telemetry over wbc. Please use the DroneBridge telemetry module**
+**As of release v0.3 almost everything that a standard WifiBroadcast image can do is supported by DroneBridge. Please do not use WBC to deliver telemetry or to do other things.**
 DroneBridge telemetry module is activated by default. To activate manually:
 
 In `wifibroadcast-1.txt` set: 
@@ -22,12 +22,13 @@ If you want wbc telemetry instead of db just go inside `wifibroadcast-1.txt` and
 
 Make sure DroneBridge telemetry is disabled. Otherwise it will not work.
 
-# What is the difference to telemetry over wifibroadcast?
+# What can it do?
 DroneBridge telemetry:
-* sends one frame at a time without splitting LTM frames (long range and groundstation to app)
+* supports auto detection of MAVLink & LTM telemetry
+* bundles MAVLink telemetry to create less overhead.
+* sends frames without splitting (long range and groundstation to app). Less lost frames.
 * sends LTM frame right after it is available --> lower latency
 * does not use FEC --> smaller packets, some bad frames are acceptable
-* adds a DroneBridge LTM frame to the stream --> extra information about RSSI and video feed
 * compatible with WifiBroadcast OSD and DroneBridge app
 * Handles sending of data to secondary screen (app) by itself (like any other DroneBridge module)
 
