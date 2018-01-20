@@ -24,5 +24,15 @@ The Raspberry Pi only possesses one UART. A second serial connection can be made
 * python3-sysv-ipc
 * python3-netifaces
 
-## Other stuff
+## Packages on hold to prevent overwrite:
+* debconf (might not be necessary)
+* firmware-brcm80211 (might not be necessary)
+* firmware-ralink
+* firmware-realtek
+* hostapd (might not be necessary)
+* raspberrypi-kernel
+* raspberrypi-sys-mods (might not be necessary)
+* va-driver-all (might not be necessary)
+
+## Mount /boot writable to enable changes of settings files
 In file `/etc/fstab` change line `/dev/mmcblk0p1  /boot           vfat    defaults,ro             0       2` to `/dev/mmcblk0p1  /boot           vfat    defaults,rw             0       2` to make config files writeable
