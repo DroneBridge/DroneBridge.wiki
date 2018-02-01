@@ -12,7 +12,7 @@ Using the DroneBridge RC packet has the advantage of being lighter and thus caus
 12 channels | crc
 :---:|:---:
 10bit/channel (values from 0-1000)| CRC-8K/3 of all channel data
-120 bit bytes Little-Endian | 8 bit
+Little-Endian | 8 bit
 
 CRC-8K/3 is defined as: 
 `--width 8 --poly 0xA6 --reflect-in False --xor-in 0x00 --reflect-out False --xor-out 0x00`
