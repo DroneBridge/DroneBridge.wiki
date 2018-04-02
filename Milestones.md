@@ -1,7 +1,7 @@
 **Milestones for past and upcoming releases:**
 
 ## Beta v0.3
-* ✔ Based on Wifibroadcast 1.6RC2
+* ✔ Based on Wifibroadcast 1.6RC5
 * ✔ support LTM and MAVLink telemetry over telemetry module
 * ✔ support LTM and MAVLink telemetry in DroneBridge Android app over same port
 * ✔ Auto detection on telemetry type in telemetry module (MAVLink stream and LTM packet wise)
@@ -11,12 +11,12 @@
 * ✔ Full move to DroneBridge raw protocol v2
 * ✔ Control module on drone sends received packet count (RC related) to status module
 * ✔ Control module has two open raw ports: One for MAVLink/MSP up/downlink and for DroneBridge RC messages
-* ✔ Creating libcommon: A library doing all the raw protocol related stuff for faster development
-* ✔ Full move to libcommon with all modules implemented in C
+* ✔ Creating libdb_common: A library doing all the raw protocol related stuff for faster development
+* ✔ Full move to libdb_common with all modules implemented in C
 * ✔ Allow to request individual settings (DB, wbc) using the DroneBridge communication protocol --> smaller packets, less traffic and better control
 * ✔ Implement DroneBridge proxy module to manage MSP/MAVLink messages between raw and UDP interface
 * ✔ MSP/MAVLink transparent up and downlink using control module and proxy module
-* ✔ Support MAVLink over only one serial port (telemetry, rc, commands over one module and serial port) using control module
+* ✔ Support MAVLink over only one serial port (telemetry, RC, commands over one module and serial port) using control module
 * ✔ Make all UDP ports configurable
 * ✔ Add RC via SUMD option to control module for use with MAVLink FCs: --> [DB_RC] --> control module --> [SUMD] --> FC
 * ✔ Allow to easily configure serial port setup and module setup via the Android app and the communication module
