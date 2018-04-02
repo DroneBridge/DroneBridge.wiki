@@ -6,7 +6,7 @@ You need:
 * **A Pi camera (v1 or v2)**
 * **Two wifi sticks ([Supported wifi adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/List-of-Wifi-cards-and-doungles))**
 
-Just write the image onto the SD cards using e.g. [Win32 Disk Imager (Windows)](https://sourceforge.net/projects/win32diskimager/) or your favorite Linux tool (e.g. dd or [some GUI tools](https://www.fossmint.com/3-best-gui-enabled-usb-image-writer-tools-on-linux/))
+Just write the image onto the SD cards using e.g. [Win32 Disk Imager (Windows)](https://sourceforge.net/projects/win32diskimager/) or your favourite Linux tool (e.g. dd or [some GUI tools](https://www.fossmint.com/3-best-gui-enabled-usb-image-writer-tools-on-linux/))
 Connect the Pi camera module to the raspberry pi that will be on the drone. Make sure your power supply for both Pis provides min. 2A current and stable 5V!
 
 **For further details please read the instructions given here: [WifiBroadcast setup and installation guide]( https://github.com/bortek/EZ-WifiBroadcast/wiki#installation--setup)**
