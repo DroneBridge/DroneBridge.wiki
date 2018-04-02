@@ -1,9 +1,9 @@
-Programms for groundstation and drone to control the drone (RC link). 
+Programms for groundstation and drone to control the drone. It is responsible for RC messages, configuration uploads/downloads the the flight controller and can handle all MAVLink traffic over one channel. 
 
-One can choose whether to generate the flight controllers serial protocol on the groundstation or use the DroneBridge RC message. Since the latter one is much shorter in size it is recommended to use it. 
+One can choose whether to generate the flight controllers serial protocol on the groundstation or use the DroneBridge RC message/protocol. Since the latter one is much shorter in size it is recommended to use it. 
 
 It allows for 12 channels.
-At the moment there is no support for MAVLink based flight controllers. If that is a problem for you feel free to create a issue. This helps developers to set priorities.
+If that is a problem for you feel free to create a issue. This helps developers to set priorities.
 The code is optimised for minimal system calls and super low latency.
 
 # Supported RCs
