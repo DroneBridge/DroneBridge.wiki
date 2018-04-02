@@ -16,7 +16,6 @@ The Raspberry Pi only possesses one UART. A second serial connection can be made
 
 # Differences to WBC 1.6 image
 ## Packages
-* python3-pip
 * python3
 ## Required python3 packages:
 * python3-psutil
@@ -33,6 +32,8 @@ The Raspberry Pi only possesses one UART. A second serial connection can be made
 * raspberrypi-kernel
 * raspberrypi-sys-mods (might not be necessary)
 * va-driver-all (might not be necessary)
+
+`apt-mark hold debconf firmware-brcm80211 firmware-ralink firmware-realtek hostapd raspberrypi-kernel raspberrypi-sys-mods va-driver-all`
 
 ## Mount /boot writable to enable changes of settings files
 In file `/etc/fstab` change line `/dev/mmcblk0p1  /boot           vfat    defaults,ro             0       2` to `/dev/mmcblk0p1  /boot           vfat    defaults,rw             0       2` to make config files writeable
