@@ -19,12 +19,12 @@
 * ✔ Support MAVLink over only one serial port (telemetry, rc, commands over one module and serial port) using control module
 * ✔ Make all UDP ports configurable
 * ✔ Add RC via SUMD option to control module for use with MAVLink FCs: --> [DB_RC] --> control module --> [SUMD] --> FC
+* ✔ Allow to easily configure serial port setup and module setup via the Android app and the communication module
 
 ## Beta v0.4
 
 * Make it easier/more convenient to calibrate the RC. Use of jscal-store & jscal-restore. Make it possible to init calibration from DroneBridge app. No jscal -s command required anymore. But keep it so users can execute other cool stuff on RC init like remapping of channels etc.
 * Implement telemetry module (air and ground) in C for less CPU usage
-* Allow to easily configure serial port setup and module setup via the Android app and the communication module
 * Allow for RC overrides on DroneBridge control module. Override messages are received by status module and written to corresponding shared memory
 
 ## Beta v0.5 and later...
