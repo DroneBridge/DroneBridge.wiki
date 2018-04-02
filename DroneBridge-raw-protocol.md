@@ -28,7 +28,7 @@ field | description
 **comm id** | Has to be the same on drone and groundstation. Associates drone with groundstation
 **port** | <ul><li>DB-control: `0x01`</li><li>DB-telemetry: `0x02`</li><li>DB-video: `0x03` </li><li>DB-communication: `0x04`</li><li>DB-status: `0x05`</li><li>DB-proxy: `0x06`</li><li>DB-RC: `0x07`</li></ul>
 **payload length** | little endian
-**sequence number** | increases with every frame sent to same port. Used to make software diversity possible.
+**sequence number** | increases with every frame sent to same port. Used to make software diversity possible. Range: 0-255
 
 
 <h3>DroneBridge raw protocol v1 custom header (deprecated - use v2!)</h3>
