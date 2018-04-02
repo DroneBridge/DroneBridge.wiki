@@ -5,7 +5,7 @@ If you choose to generate the final MSP/MAVLink-set-RC messages on the ground yo
 
 Using the DroneBridge RC packet has the advantage of being lighter and thus causing less lost packets on your data down-link from the drone. This is a natural issue when you have a bi directional link on just one frequency. In case you do not want to have a second adapter operating on a different frequency on the drone and groundstation and still want to have good video performance it is recommended you control your drone with the DroneBridge control module (groundstation). It uses the DroneBridge RC packet and allows for 12 channels with 1024 steps of resolution. Note that when you are using a MAVLink based flight controller you have to set up a serial port for SUMD. MAVLink RC messages are not supported!
 
-**DroneBridge RC messages are 52% shorter compared to MSPv2 messages with a equal number of channels while security and latency remain the same!**
+**DroneBridge RC messages are 52% shorter compared to MSPv2 messages with an equal number of channels while security and latency remain the same!**
 
 ## The packet
 ### Specification
