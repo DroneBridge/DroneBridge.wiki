@@ -1,7 +1,7 @@
 **Milestones for past and upcoming releases:**
 
-## Beta v0.3
-* ✔ Based on Wifibroadcast 1.6RC5
+## Beta v0.3 (released)
+* ✔ Based on Wifibroadcast 1.6RC6
 * ✔ support LTM and MAVLink telemetry over telemetry module
 * ✔ support LTM and MAVLink telemetry in DroneBridge Android app over same port
 * ✔ Auto detection on telemetry type in telemetry module (MAVLink stream and LTM packet wise)
