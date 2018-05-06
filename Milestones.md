@@ -23,6 +23,9 @@
 
 ## Beta v0.4
 
+* Provide a new MAVLink config option that is a simple pass through
+* Check if SUMD is working
+* Allow app to send user data for debugging purposes
 * Make it easier/more convenient to calibrate the RC. Use of jscal-store & jscal-restore. Make it possible to init calibration from DroneBridge app. No jscal -s command required anymore. But keep it so users can execute other cool stuff on RC init like remapping of channels etc.
 * Implement telemetry module (air and ground) in C for less CPU usage
 * Allow for RC overrides on DroneBridge control module. Override messages are received by status module and written to corresponding shared memory
