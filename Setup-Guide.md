@@ -62,7 +62,7 @@ Since DroneBridge Beta v0.3 the MAVLink protocol is supported by all modules (co
  - Connect your Raspberry Pi 3,3V UART to the `TELEM1` port of your flight controller.
 
 ### DroneBridge configuration
-With MAVLink based flight controllers it is recommended that you use the single port config of DroneBridge. This means that only one serial connection exists between FC and AirPi. All data over this serial port is handled by the control module on the AirPi. The control module will separate MAVLink telemetry messages from the stream and send them to the telemetry module on the GroundPi.
+With MAVLink based flight controllers it is recommended that you use the single port config of DroneBridge with a transparent pass through. This means that only one serial connection exists between FC and AirPi. All data over this serial port is handled by the control module on the AirPi. The control module will send packets of 128 bytes each to the telemetry module on the GroundPi. Do not use this option if you do not have a constant stream of data!
 #### DroneBridgeGround.ini
     # Enable telemetry module so that we can receive MAVLink telemetry
     en_control=Y
@@ -78,11 +78,14 @@ With MAVLink based flight controllers it is recommended that you use the single 
     serial_int_cont=/dev/ttyACM0
     # The baud rate the FC set on TELEM1
     baud_control=115200
-    # Serial protocol 4 = MAVLinkv2
-    serial_prot=4
+    # Serial protocol 5 = transparent pass through
+    serial_prot=5
     # Set to Y if you have a FTDI adapter connected and want to use RC over DroneBridge
     enable_sumd_rc=N  
     serial_int_sumd=/dev/ttyACM1
+
+#### osdconfig.txt
+    #define MAVLINK
 
 # Notes to SUMD and UART
 If you need more than the one UART that the Raspberry Pi offers you can also connect a FTDI adapter to your AirPi. This is recommended if you want to use SUMD as RC link to FC.
