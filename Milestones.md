@@ -21,9 +21,12 @@
 * ✔ Add RC via SUMD option to control module for use with MAVLink FCs: --> [DB_RC] --> control module --> [SUMD] --> FC
 * ✔ Allow to easily configure serial port setup and module setup via the Android app and the communication module
 
-## Beta v0.4
+## Beta v0.3.1 (released)
 
 * Provide a new MAVLink config option that is a simple pass through
+
+## Beta v0.4
+
 * Check if SUMD is working
 * Allow app to send user data for debugging purposes
 * Make it easier/more convenient to calibrate the RC. Use of jscal-store & jscal-restore. Make it possible to init calibration from DroneBridge app. No jscal -s command required anymore. But keep it so users can execute other cool stuff on RC init like remapping of channels etc.
