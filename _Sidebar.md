@@ -8,6 +8,7 @@
   * [Control module](https://github.com/seeul8er/DroneBridge/wiki/Control-module)
   * [Proxy module](https://github.com/seeul8er/DroneBridge/wiki/Proxy-module)
 * Developer Guide
+  * [Using DroneBridge Python lib](https://github.com/seeul8er/DroneBridge/wiki/Using-DroneBridge-lib-to-sent-your-custom-data-(Python))
   * [DroneBridge raw protocol](https://github.com/seeul8er/DroneBridge/wiki/DroneBridge-raw-protocol)
   * [DroneBridge communication protocol](https://github.com/seeul8er/DroneBridge/wiki/DroneBridge-communication-protocol)
   * [DroneBridge status protocol](https://github.com/seeul8er/DroneBridge/wiki/DroneBridge-status-protocol)
