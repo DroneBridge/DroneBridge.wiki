@@ -147,7 +147,7 @@ MSP commands get sent directly by the communication module. They get addressed d
 ## System identification request
 ```javascript
 { "destination": 1, 
-  "type": "system_ident",
+  "type": "system_ident_req",
   "id": 4321
 }
 ```
@@ -155,7 +155,7 @@ MSP commands get sent directly by the communication module. They get addressed d
 ## System identification response
 ```javascript
 { "destination": 4,
-  "type": "system_ident",
+  "type": "system_ident_rsp",
   "origin": "groundstation",
   "HID": 0,
   "FID": 101,
