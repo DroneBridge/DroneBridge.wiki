@@ -1,7 +1,8 @@
 # What can it do?
-* **Request settings** and configuration of drone, groundstation and camera including: DroneBridge-, GoPro-, Wifibroadcast-Settings
-* **Change settings** of DroneBridge, Wifibroadcast and GoPro
-* Easily to be extended to send any command to groundstation or drone. Like shell commands
+* **Request settings** and configuration of drone, ground station and camera including DroneBridge-, GoPro-, WifiBroadcast-Settings
+* **Change settings** of DroneBridge, WifiBroadcast and GoPro
+* **Request & send firmware/hardware version**
+* Easily to be extended to send any command to ground station or drone. Like shell commands
 
 This protocol is based on JSON which can be transported using the DroneBridge Raw protocol (Groundstation <--> Drone), DroneBridge USB protocol (App <--> Groundstation) or standard network protocols like UDP (wifi mode or USB tethering)
 
@@ -143,6 +144,25 @@ MSP commands get sent directly by the communication module. They get addressed d
 }
 ```
 
+## System identification request
+```javascript
+{ "destination": 1, 
+  "type": "system_ident",
+  "id": 4321
+}
+```
+
+## System identification response
+```javascript
+{ "destination": 4,
+  "type": "system_ident",
+  "origin": "groundstation",
+  "HID": 0,
+  "FID": 101,
+  "id": 4321
+}
+```
+
 ## Fields
 * **destination**: Who should process the JSON? --> 1 for groundstation only; 2 for groundstation and drone; 3 for GoPro, 4 for app
 * **request**: What settings are requested? Choose: db, wbc, gp
@@ -151,6 +171,8 @@ MSP commands get sent directly by the communication module. They get addressed d
 * **origin**: "drone" | "groundstation" | "gopro"
 * **change**: "db" | "wbc" | "gopro"
 * **settings**: Object with all settings inside. "name1" etc. are the names from the original settings file
+* **HID**: Hardware ID: 0 = DroneBridge for RPi, 1 = DroneBridge for ESP32 (wifi mode)
+* **FID**: Firmware version: devide by 100 to get exact formatting (101 = firmware version v1.10)
 
 # Sequence Diagramms
 ![Settings Request Sequence Diagramm](https://raw.githubusercontent.com/seeul8er/DroneBridge/master/wiki/Comm_Sequence_SettingsRequest.jpg)
