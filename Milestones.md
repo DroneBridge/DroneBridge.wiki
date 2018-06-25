@@ -23,17 +23,22 @@
 
 ## Beta v0.3.1 (released)
 
-* Provide a new MAVLink config option that is a simple pass through
+* ✔ Provide a new MAVLink config option that is a simple pass through
 
 ## Beta v0.4
 
-* Check if SUMD is working
-* Allow app to send user data for debugging purposes
-* Make it easier/more convenient to calibrate the RC. Use of jscal-store & jscal-restore. Make it possible to init calibration from DroneBridge app. No jscal -s command required anymore. But keep it so users can execute other cool stuff on RC init like remapping of channels etc.
-* Implement telemetry module (air and ground) in C for less CPU usage
-* Allow for RC overrides on DroneBridge control module. Override messages are received by status module and written to corresponding shared memory
+* ✔ Verified SUMD RC output in UAV
+* ✔ App sends user data for debugging purposes (only on crash)
+* ✔ Implement telemetry module (air and ground) in C for less CPU usage
+* ✔ Merge telemetry module code & proxy module code into one executable
+* ✔ Release DroneBridge for ESP32 (ultra cheap medium-range UAV link)
+* ✔ Added working example on how to use DroneBridge python lib
+* ✔ New and more robust hotspot checker (move away form EZ-Wifibroadcasts way of doing things)
+* ✔ Fixed OSD via proxy telemetry
 
 ## Beta v0.5 and later...
+* Make it easier/more convenient to calibrate the RC. Use of jscal-store & jscal-restore. Make it possible to init calibration from DroneBridge app. No jscal -s command required anymore. But keep it so users can execute other cool stuff on RC init like remapping of channels etc.
+* Allow for RC overrides on DroneBridge control module. Override messages are received by status module and written to corresponding shared memory
 * Implement diversity reception on all ground modules
 * Upload and verify missions using android app
 * Allow to select video source on drone and phone: Pi camera or UVC (easycap) (directly to phone or to AirPi)
