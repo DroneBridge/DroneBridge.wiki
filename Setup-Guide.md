@@ -75,7 +75,7 @@ With MAVLink based flight controllers it is recommended that you use the single 
     en_comm=Y
     en_control=Y
     # Serial interface of AirPi-UART connected to FC
-    serial_int_cont=/dev/ttyACM0
+    serial_int_cont=/dev/ttyAMA0
     # The baud rate the FC set on TELEM1
     baud_control=115200
     # Serial protocol 5 = transparent pass through
