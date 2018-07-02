@@ -1,4 +1,4 @@
-# **Beta v0.3.1 released!**
+# **Beta v0.4 released!**
 **[Download](https://github.com/seeul8er/DroneBridge/releases)**
 
 Check out the installation guide and wifibroadcast wiki
