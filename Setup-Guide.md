@@ -53,7 +53,7 @@ By default the configuration of DroneBridge should work with iNAV.
     serial_prot=2
     # optional SUMD RC output
     enable_sumd_rc=N  
-    serial_int_sumd=/dev/ttyACM1
+    serial_int_sumd=/dev/ttyUSB0
 
 ## Setup: MAVLink based flight controller
 Since DroneBridge Beta v0.3 the MAVLink protocol is supported by all modules (control, telemetry, app)
@@ -82,7 +82,7 @@ With MAVLink based flight controllers it is recommended that you use the single 
     serial_prot=5
     # Set to Y if you have a FTDI adapter connected and want to use RC over DroneBridge
     enable_sumd_rc=N  
-    serial_int_sumd=/dev/ttyACM1
+    serial_int_sumd=/dev/ttyUSB0
 
 #### osdconfig.txt
     #define MAVLINK
