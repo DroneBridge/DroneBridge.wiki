@@ -163,6 +163,31 @@ MSP commands get sent directly by the communication module. They get addressed d
 }
 ```
 
+## Ping request
+```javascript
+{ "destination": 2, 
+  "type": "pingrequest",
+  "id": 4321
+}
+```
+
+## Ping response
+```javascript
+{ "destination": 3, 
+  "type": "pingresponse",
+  "id": 4321
+}
+```
+
+## Error response
+```javascript
+{ "destination": 3, 
+  "type": "error",
+  "message": "Some kind of error message",
+  "id": 4321
+}
+```
+
 ## Fields
 * **destination**: Who should process the JSON? --> 1 for groundstation only; 2 for groundstation and drone; 3 for GoPro, 4 for app
 * **request**: What settings are requested? Choose: db, wbc, gp
