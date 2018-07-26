@@ -173,7 +173,7 @@ MSP commands get sent directly by the communication module. They get addressed d
 
 ## Ping response
 ```javascript
-{ "destination": 3, 
+{ "destination": 4, 
   "type": "pingresponse",
   "origin": "drone",
   "id": 4321
@@ -182,7 +182,7 @@ MSP commands get sent directly by the communication module. They get addressed d
 
 ## Error response
 ```javascript
-{ "destination": 3, 
+{ "destination": 4, 
   "type": "error",
   "origin": "groundstation",
   "message": "Some kind of error message",
