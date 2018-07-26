@@ -175,6 +175,7 @@ MSP commands get sent directly by the communication module. They get addressed d
 ```javascript
 { "destination": 3, 
   "type": "pingresponse",
+  "origin": "drone",
   "id": 4321
 }
 ```
@@ -183,6 +184,7 @@ MSP commands get sent directly by the communication module. They get addressed d
 ```javascript
 { "destination": 3, 
   "type": "error",
+  "origin": "groundstation",
   "message": "Some kind of error message",
   "id": 4321
 }
