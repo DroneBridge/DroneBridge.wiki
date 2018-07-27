@@ -171,6 +171,14 @@ MSP commands get sent directly by the communication module. They get addressed d
 }
 ```
 
+## ACK response
+```javascript
+{ "destination": 4, 
+  "type": "ack",
+  "id": 4321
+}
+```
+
 ## Ping response
 ```javascript
 { "destination": 4, 
