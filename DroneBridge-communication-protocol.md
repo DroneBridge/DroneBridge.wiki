@@ -163,6 +163,16 @@ MSP commands get sent directly by the communication module. They get addressed d
 }
 ```
 
+## Camera select 
+http://www.arducam.com/multi-camera-adapter-module-raspberry-pi/ is required!
+```javascript
+{ "destination": 5,
+  "type": "camselect",
+  "cam": 0,
+  "id": 4321
+}
+```
+
 ## Ping request
 ```javascript
 { "destination": 2, 
@@ -199,7 +209,7 @@ MSP commands get sent directly by the communication module. They get addressed d
 ```
 
 ## Fields
-* **destination**: Who should process the JSON? --> 1 for groundstation only; 2 for groundstation and drone; 3 for GoPro, 4 for app
+* **destination**: 1 for groundstation only; 2 for groundstation and drone; 3 for GoPro, 4 for app, 5 for UAV only
 * **request**: What settings are requested? Choose: db, wbc, gp
 * **response**: What settings are included? Choose: db, wbc, gp
 * **id**: random 4 digit ID to identify request and response
