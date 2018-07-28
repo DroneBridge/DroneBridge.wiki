@@ -165,6 +165,8 @@ MSP commands get sent directly by the communication module. They get addressed d
 
 ## Camera select 
 http://www.arducam.com/multi-camera-adapter-module-raspberry-pi/ is required!
+
+"cam" is the index and can be 0 or 1
 ```javascript
 { "destination": 5,
   "type": "camselect",
