@@ -22,6 +22,7 @@ The Raspberry Pi only possesses one UART. A second serial connection can be made
 * python3-serial
 * python3-sysv-ipc
 * python3-netifaces
+* python3-rpi.gpio
 
 ## Packages on hold to prevent overwrite:
 * debconf (might not be necessary)
