@@ -1,3 +1,17 @@
+# Features
+
+ - Display low latency video stream of wifibroadcast (USB Tethering or Wifi-AP)
+ - Implementation of DroneBridge communication protocol
+ - Display RC link quality from DroneBridge control module
+ - User Interface to change settings of DroneBridge modules and Wifibroadcast
+ - Full support for LTM-Protocol
+ - Full support for MAVLink Telemetry
+ - Show home point and drone on map
+ - Calculate battery percent from ampere or voltage using a battery model
+ - Show Wifibroadcast status: bad blocks/lost packets - bitrate and link quality
+ - Display distance between pilot (app) and drone
+ - Support for MSPv1 (Betaflight/Cleanflight) and MSPv2 (iNAV)
+
 # Installation and Requirements
 While still in beta phase you will need to download the latest DroneBridge App release from links provided in this repository.
 
