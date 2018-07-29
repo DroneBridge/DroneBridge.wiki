@@ -36,14 +36,22 @@
 * ✔ New and more robust hotspot checker (move away form EZ-Wifibroadcasts way of doing things)
 * ✔ Fixed OSD via proxy telemetry
 
-## Beta v0.5 and later...
-* Make it easier/more convenient to calibrate the RC. Use of jscal-store & jscal-restore. Make it possible to init calibration from DroneBridge app. No jscal -s command required anymore. But keep it so users can execute other cool stuff on RC init like remapping of channels etc.
+## Beta v0.5
+
+* Easier/more convenient way to calibrate the RC. Use of jscal-store & jscal-restore. Init calibration from DroneBridge app possible.
+* Support for OpenTX based radios (eg. all Taranis models, tested with FrSky X-Lite and OpenTX 2.2)
+* Support for multiple cameras using a [multi camera adapter](http://www.arducam.com/multi-camera-adapter-module-raspberry-pi/) - switch can be issued via app
+* Fixed telemetry stream when connected via USB tethering
+* Added new communication messages: ping, ask, camswitch, rcadjust
+* Added version file
+* Massive stability & usability improvements in combination with DroneBridge app (70% less cpu usage, 4ms less latency, new user dialogs to see whats going on, bugfixes etc.)
+
+## Beta v0.6 and later...
+* Add plugin system so users can easily add their own scripts to the system
 * Allow for RC overrides on DroneBridge control module. Override messages are received by status module and written to corresponding shared memory
 * Implement diversity reception on all ground modules
 * Upload and verify missions using android app
-* Allow to select video source on drone and phone: Pi camera or UVC (easycap) (directly to phone or to AirPi)
 * Create a less CPU intensive OSD that looks nicer and is optimized for aerial photography. Use it instead of WBC OSD
 * Allow the creation of missions for iNAV and MAVLink in the Android app
 * Implement head tracking module that uses RC overwrite
-* Implement head tracking in Android app and send data to head tracking module and allows for VR goggles to be used
 * Allow DroneBridge to start in "Desktop-Mode" on ground pi to use with mwptools (iNAV) or QGroundControl, AMP Planner 2 UgCS (MAVLInk)
