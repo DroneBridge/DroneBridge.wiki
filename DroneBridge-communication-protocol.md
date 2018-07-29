@@ -175,6 +175,17 @@ http://www.arducam.com/multi-camera-adapter-module-raspberry-pi/ is required!
 }
 ```
 
+## "Calibrate" RC/Joystick
+This is no real calibration. "jscal" is told to use the full range for each axis provided by the HID (eg -127 to 127). By default the system may only use values from -125 to 125 and adds a dead zone. As the user needs to calibrate his RC locally it is not necessary to do it all over again on the ground station. We just make sure the fully range is used. 
+
+```javascript
+{ "destination": 1,
+  "type": "adjustrc",
+  "device": "/dev/input/js0",
+  "id": 4321
+}
+```
+
 ## Ping request
 ```javascript
 { "destination": 2, 
