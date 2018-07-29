@@ -25,7 +25,7 @@
 
 * ✔ Provide a new MAVLink config option that is a simple pass through
 
-## Beta v0.4
+## Beta v0.4 (released)
 
 * ✔ Verified SUMD RC output in UAV
 * ✔ App sends user data for debugging purposes (only on crash)
