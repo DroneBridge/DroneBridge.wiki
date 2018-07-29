@@ -17,12 +17,16 @@ The Raspberry Pi only possesses one UART. A second serial connection can be made
 # Differences to WBC 1.6 image
 ## Packages
 * python3
+* python3-pip
+* ntp
+
 ## Required python3 packages:
 * python3-psutil
 * python3-serial
 * python3-sysv-ipc
 * python3-netifaces
 * python3-rpi.gpio
+* python3-evdev
 
 ## Packages on hold to prevent overwrite:
 * debconf (might not be necessary)
