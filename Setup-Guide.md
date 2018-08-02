@@ -33,7 +33,6 @@ By default the configuration of DroneBridge should work with iNAV.
 #### DroneBridgeGround.ini
 
     en_control=Y  
-    en_tel=Y  
     en_comm=Y
 
 #### DroneBridgeAir.ini
@@ -64,9 +63,7 @@ Since DroneBridge Beta v0.3 the MAVLink protocol is supported by all modules (co
 ### DroneBridge configuration
 With MAVLink based flight controllers it is recommended that you use the single port config of DroneBridge with a transparent pass through. This means that only one serial connection exists between FC and AirPi. All data over this serial port is handled by the control module on the AirPi. The control module will send packets of 128 bytes each to the telemetry module on the GroundPi. Do not use this option if you do not have a constant stream of data!
 #### DroneBridgeGround.ini
-    # Enable telemetry module so that we can receive MAVLink telemetry
     en_control=Y
-    en_tel=Y
     en_comm=Y
 
 #### DronebridgeAir.ini
