@@ -2,7 +2,7 @@
 The basic setup is exactly the same as with EZ-WifiBroadcast.
 You need:
 * **Two Raspberry Pis (Pi Zero W should work but Pi 2 or 3 are recommended)**
-* **Two SD cards with min. 8GB storage**
+* **Two SD cards with min. 4GB storage**
 * **A Pi camera (v1 or v2)**
 * **Two wifi sticks ([Supported wifi adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/List-of-Wifi-cards-and-doungles))**
 
@@ -12,7 +12,7 @@ Connect the Pi camera module to the raspberry pi that will be on the drone. Make
 **For further details please read the instructions given here: [WifiBroadcast setup and installation guide]( https://github.com/bortek/EZ-WifiBroadcast/wiki#installation--setup)**
 
 ## Setup: MultiWii based flight controller
-**Supported flight controllers run Betaflight, Cleanflight or iNAV (recommended)**
+**Supported flight controllers run iNAV (recommended) or MAVLink based systems**
 **The default setup is for iNAV which uses MSPv2**
 
 With MultiWii based flight controllers you should use the multi port configuration of DroneBridge. This means that you have two serial connections between flight controller and AirPi. One is for LTM telemetry & the other one for MSP messages (missions, RC etc.). You can also use only one serial connection with LTM if you only need telemetry.
@@ -42,11 +42,11 @@ By default the configuration of DroneBridge should work with iNAV.
     en_comm=Y  
     en_control=Y
     # serial interface for LTM & telemetry module
-    serial_int_tel=/dev/ttyAMA0
+    serial_int_tel=/dev/serial0
     # auto|ltm|mavlink
     tel_proto=auto
     # serial interface for MSP & control module
-    serial_int_cont=/dev/ttyACM0
+    serial_int_cont=/dev/serial1
     # baud rate set on MSP interface
     baud_control=115200
     # 2 = MSPv2
@@ -75,7 +75,7 @@ With MAVLink based flight controllers it is recommended that you use the single 
     en_comm=Y
     en_control=Y
     # Serial interface of AirPi-UART connected to FC
-    serial_int_cont=/dev/ttyAMA0
+    serial_int_cont=/dev/serial0
     # The baud rate the FC set on TELEM1
     baud_control=115200
     # Serial protocol 5 = transparent pass through
@@ -100,4 +100,4 @@ In the DroneBridge configuration files you can specify `interface_selection`. Se
 
 Set `interface_selection` to `manual` and you can specify an interface for every module. So you can e.g. use one wifi stick for video and telemetry and the other one for RC. You can even set them to different frequencies to avoid packet loss and bad video. To change the interface for the control module e.g. set `interface_control=18a6f716a511` where `18a6f716a511` is the MAC address of the interface to be used. To change the frequency you need to edit the wifibroadcast settings. Visit [WifiBroadcast config options](https://github.com/bortek/EZ-WifiBroadcast/wiki/Configuration-options)
 
-PLEASE NOTE: As of release v0.3 DroneBridge modules do not support diversity reception!
+PLEASE NOTE: As of release v0.5 DroneBridge modules do not support diversity reception!
