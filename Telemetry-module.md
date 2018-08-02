@@ -1,5 +1,5 @@
 # How to activate?
-**As of release v0.3 almost everything that a standard WifiBroadcast image can do is supported by DroneBridge. Please do not use WBC to deliver telemetry**
+**As of release v0.3 almost everything that a standard WifiBroadcast image can do is supported by DroneBridge. Please do not use WBC to deliver telemetry.**
 DroneBridge telemetry module is activated by default. The ground implementation is fully integrated into the code of the proxy module. To activate manually:
 
 In `wifibroadcast-1.txt` set: 
