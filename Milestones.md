@@ -36,7 +36,7 @@
 * ✔ New and more robust hotspot checker (move away form EZ-Wifibroadcasts way of doing things)
 * ✔ Fixed OSD via proxy telemetry
 
-## Beta v0.5
+## Beta v0.5 (released)
 
 * ✔ Easier/more convenient way to calibrate the RC. Use of jscal-store & jscal-restore. Init calibration from DroneBridge app possible.
 * ✔ Support for OpenTX based radios (eg. all Taranis models, tested with FrSky X-Lite and OpenTX 2.2)
@@ -48,7 +48,7 @@
 
 ## Beta v0.6 and later...
 * Add plugin system so users can easily add their own scripts to the system
-* Upload and verify missions using android app
+* Upload and verify missions using the android app
 * Rewrite the WBC video module using faster FEC libs and DroneBridge raw protocol
 * Remove all telemetry/MSP/MAVLink related stuff from the image that comes with WBC
 * Allow for RC overrides on DroneBridge control module. Override messages are received by status module and written to corresponding shared memory
