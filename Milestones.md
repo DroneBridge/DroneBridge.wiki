@@ -46,7 +46,10 @@
 * ✔ Added version file
 * ✔ Massive stability & usability improvements in combination with DroneBridge app (70% less cpu usage, 4ms less latency, new user dialogs to see whats going on, bugfixes etc.)
 
-## Beta v0.6 and later...
+## Beta v0.5.1
+* MSP/LTM single port config
+
+## Betav 0.7 and later...
 * Add plugin system so users can easily add their own scripts to the system
 * Upload and verify missions using the android app
 * Rewrite the WBC video module using faster FEC libs and DroneBridge raw protocol
