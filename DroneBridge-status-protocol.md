@@ -5,7 +5,7 @@ Sent by control module on AirPi ~5Hz
 Description         | Values                   | Details
 :-------------:     | :--------:               | :--------:
 RSSI RC on UAV      | signed little-endian (?) | 1 byte
-received RC packet/s| unsigned little-endian   | 1 byte
+received RC packets/s| unsigned little-endian   | 1 byte
 AirPi CPU usage [%] | unsigned little-endian   | 1 byte
 AirPi CPU temp [°C] | unsigned little-endian   | 1 byte
 unused              | unsigned little-endian   | 2 bytes
