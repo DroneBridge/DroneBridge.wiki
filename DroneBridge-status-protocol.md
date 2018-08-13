@@ -1,27 +1,41 @@
-# DroneBridge system-status message
+# Message received by status module via long range link (embedded in raw protocol)
+## UAV-RC status update message
+Sent by control module on AirPi ~5Hz
+
+Description         | Values                   | Details
+:-------------:     | :--------:               | :--------:
+RSSI RC on UAV      | signed little-endian (?) | 1 byte
+received RC packet/s| unsigned little-endian   | 1 byte
+AirPi CPU usage [%] | unsigned little-endian   | 1 byte
+AirPi CPU temp [°C] | unsigned little-endian   | 1 byte
+unused              | unsigned little-endian   | 2 bytes
+
+
+# Messages sent by status module via UDP to a ground control station (app)
+## DroneBridge system-status message
 
 This frame is generated and sent by the status module as a UDP packet to port 1608. It is 20 bytes long and has the following structure:
 
-| identifier| message id | mode | RC packet loss [%] | RSSI drone    | RSSI groundstation | damaged blocks (wbc)| lost packets (wbc) | kbitrate (wbc) | crc8 |
+| identifier| message id | mode | RC packet loss [%] | RSSI drone    | RSSI ground station | damaged blocks (wbc)| lost packets (wbc) | kbitrate (wbc) | crc8 |
 | :-------------: |:----: |:----:| :---------:|:--------:|:----------:|:---------:| :----------:|:-----:|:------:|
-| $D    |   1   | UTF-8   | unsigned  | signed | signed | unsigned little endian | unsigned little endian | unsigned little endian | -
+| $D    |   1   | UTF-8   | unsigned  | signed | signed | unsigned little-endian | unsigned little-endian | unsigned little-endian | -
 | 2 bytes    | 1 byte   | 1 byte |        1byte |   1 byte      |      1 byte        |     4 bytes         |   4 bytes | 4 bytes | 1 byte
 
-# DroneBridge RC-status message
+## DroneBridge RC-status message
 
-Gets the RC-Channel values from control module (groundstation). The values are in between 1000 and 2000. These are the values right before they get transformed to DroneBridge RC protocol so calibration issues can be detected!
+Gets the RC-Channel values from the control module (ground station). The values are in between 1000 and 2000. These are the values right before they get transformed to DroneBridge RC protocol so calibration issues can be detected!
 
 Description     | Values                   | Details
 :-------------: | :--------:               | :--------:
 identifier      | $D                       | 2 bytes
 message id      | 2                        | 1 byte
-ch1             | unsigned little endian   | 2 bytes
-ch2             | unsigned little endian   | 2 bytes
-ch3             | unsigned little endian   | 2 bytes
-ch4             | unsigned little endian   | 2 bytes
-ch5             | unsigned little endian   | 2 bytes
-ch6             | unsigned little endian   | 2 bytes
-ch7             | unsigned little endian   | 2 bytes
+ch1             | unsigned little-endian   | 2 bytes
+ch2             | unsigned little-endian   | 2 bytes
+ch3             | unsigned little-endian   | 2 bytes
+ch4             | unsigned little-endian   | 2 bytes
+ch5             | unsigned little-endian   | 2 bytes
+ch6             | unsigned little-endian   | 2 bytes
+ch7             | unsigned little-endian   | 2 bytes
 ch8             | unsigned little endian   | 2 bytes
 ch9             | unsigned little endian   | 2 bytes
 ch10            | unsigned little endian   | 2 bytes
