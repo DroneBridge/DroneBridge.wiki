@@ -46,17 +46,23 @@
 * ✔ Added version file
 * ✔ Massive stability & usability improvements in combination with DroneBridge app (70% less cpu usage, 4ms less latency, new user dialogs to see whats going on, bugfixes etc.)
 
-## Beta v0.5.1
-* MSP/LTM single port config
+## Beta v0.6
+* ✔ **Plugin system so users can easily add their own scripts and modules to DroneBridge. Plugins can be easily installed on every new release so users do not need to modify the newly released image to get their personal code running again.**
+* ✔ Fixed IPChecker: KeyError when no USB tethering or ethernet connected
+* ✔ Fixed startup script when manually setting the wifi adapters for the modules
+* ✔ **Support for 12ch MAVLink output via DroneBridge RC.** Or 14ch MAVLink when not using DroneBridge RC (not recommended)
+* ✔ **Control module on UAV side write received RC channel values to shared memory so that plugins can access the channel values**
+* **Control module reports CPU usage and temp of AirPi to ground station** in the same message as the RC RSSI.
+* Support to switch between up to 4 cameras connected via a multi camera module by arducam.
 
 ## Betav 0.7 and later...
-* Add plugin system so users can easily add their own scripts to the system
+* MSP/LTM single port config
+* Add support for RTL8812au cards with imporved driver and maybe a new kernel
+* Create a Buildroot project for DroneBridge (move away from raspbian, easier Kernel development)
 * Upload and verify missions using the android app
 * Rewrite the WBC video module using faster FEC libs and DroneBridge raw protocol
 * Remove all telemetry/MSP/MAVLink related stuff from the image that comes with WBC
-* Allow for RC overrides on DroneBridge control module. Override messages are received by status module and written to corresponding shared memory
+* Allow for RC overrides on DroneBridge control module. Override messages are received by status module and written to corresponding shared memory. Can be used for head tracking etc.
 * Implement diversity reception on all ground modules
-* Create a less CPU intensive OSD that looks nicer and is optimized for aerial photography. Use it instead of WBC OSD
 * Allow the creation of missions for iNAV and MAVLink in the Android app
-* Implement head tracking module that uses RC overwrite
 * Allow DroneBridge to start in "Desktop-Mode" on ground pi to use with mwptools (iNAV) or QGroundControl, AMP Planner 2 UgCS (MAVLInk)
