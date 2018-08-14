@@ -18,10 +18,12 @@ AirPi low voltage = 1 if low.
 
 This frame is generated and sent by the status module as a UDP packet to port 1608. It is 20 bytes long and has the following structure:
 
-| identifier| message id | mode | RC packet loss [%] | RSSI drone    | RSSI ground station | damaged blocks (wbc)| lost packets (wbc) | kbitrate (wbc) | crc8 |
+| identifier| message id | mode | RC packet loss [%] | RSSI drone    | RSSI ground station | damaged blocks (wbc)| lost packets (wbc) | kbitrate (wbc) | voltage status |
 | :-------------: |:----: |:----:| :---------:|:--------:|:----------:|:---------:| :----------:|:-----:|:------:|
-| $D    |   1   | UTF-8   | unsigned  | signed | signed | unsigned little-endian | unsigned little-endian | unsigned little-endian | -
+| $D    |   1   | UTF-8   | unsigned  | signed | signed | unsigned little-endian | unsigned little-endian | unsigned little-endian | bit 0: GNDPi; <p> bit 1: AirPi
 | 2 bytes    | 1 byte   | 1 byte |        1byte |   1 byte      |      1 byte        |     4 bytes         |   4 bytes | 4 bytes | 1 byte
+
+Voltage status: bit 0: if 1 GNDPi is on low voltage; bit 1: if 1 AirPi is on low voltage
 
 ## DroneBridge RC-status message
 
