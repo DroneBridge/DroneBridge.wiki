@@ -8,8 +8,10 @@ RSSI RC on UAV      | signed little-endian (?) | 1 byte
 received RC packets/s| unsigned little-endian   | 1 byte
 AirPi CPU usage [%] | unsigned little-endian   | 1 byte
 AirPi CPU temp [°C] | unsigned little-endian   | 1 byte
-unused              | unsigned little-endian   | 2 bytes
+AirPi low voltage   | unsigned little-endian   | 1 byte
+unused              | unsigned little-endian   | 1 byte
 
+AirPi low voltage = 1 if low.
 
 # Messages sent by status module via UDP to a ground control station (app)
 ## DroneBridge system-status message
