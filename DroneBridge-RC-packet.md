@@ -1,4 +1,5 @@
 ## Introduction
+The DroneBridge RC packet is transorted via the DroneBridge raw protocol. It is a possible payload.
 
 With DroneBridge Beta v3 and higher you can decide whether you want to control your UAV by generating MSP/MAVLink messages on the groundstation or use the DroneBridge RC packet.
 If you choose to generate the final MSP/MAVLink-set-RC messages on the ground you can have up to 16 channels with MSP and 8 channels with MAVLink. Just send the message with the DroneBridge raw protocol to DB_PORT_CONTROL and the control module on the UAV will pass the message on to the flight controller.
