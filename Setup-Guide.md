@@ -1,3 +1,10 @@
+# Content
+
+* [Basic hardware & setup](https://github.com/seeul8er/DroneBridge/wiki/Setup-Guide/#basic-hardware--setup)
+* [MultiWii based flight controller (iNAV)](https://github.com/seeul8er/DroneBridge/wiki/Setup-Guide/#setup-multiwii-based-flight-controller)
+* [MAVLink based flight controller](https://github.com/seeul8er/DroneBridge/wiki/Setup-Guide/#setup-mavlink-based-flight-controller)
+* [Connecting a RC transmitter](https://github.com/seeul8er/DroneBridge/wiki/Setup-Guide/#connecting-a-rc-transmitter)
+
 # Basic hardware & setup
 The basic setup is exactly the same as with EZ-WifiBroadcast.
 You need:
@@ -83,6 +90,23 @@ With MAVLink based flight controllers it is recommended that you use the single 
 
 #### osdconfig.txt
     #define MAVLINK
+
+# Connecting a RC transmitter
+
+You can use DroneBridge to control your UAV. Currently the FrSky i6S and all OpenTX based RCs are supported.
+
+Steps:
+ 1. Connect the RC via USB to the ground station
+ 2. If possible: Disable the built-in transmitter of the RC to reduce rf noise (better video)
+
+RC commands are sent to the UAV using lower bit rates then the video stream. This means that your RC range should be significantly higher than your video range. That way you are/should be able to control the UAV even when your video feed is already down. As of release v0.5 the RC implementation is not much tested. Please use with caution!
+
+Known bugs:
+ * If you decide to switch the current RC hardware (hot swap) you need to reboot the ground station. Connecting and then disconnecting hardware #1 followed by connecting hardware #2 is not possible without reboot. If both RCs run on the same firmware a hot swap is possible without reboot.
+
+Advantages of RC via DroneBridge over the transmitter built into the RC:
+
+ * DroneBridge set-ups generally offer a lot more range
 
 # Notes to SUMD and UART
 If you need more than the one UART that the Raspberry Pi offers you can also connect a FTDI adapter to your AirPi. This is recommended if you want to use SUMD as RC link to FC.
