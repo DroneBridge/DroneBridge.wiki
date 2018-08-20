@@ -3,7 +3,7 @@
 * [Basic hardware & setup](https://github.com/seeul8er/DroneBridge/wiki/Setup-Guide/#basic-hardware--setup)
 * [MultiWii based flight controller (iNAV)](https://github.com/seeul8er/DroneBridge/wiki/Setup-Guide/#setup-multiwii-based-flight-controller)
 * [MAVLink based flight controller](https://github.com/seeul8er/DroneBridge/wiki/Setup-Guide/#setup-mavlink-based-flight-controller)
-* [Connecting a RC transmitter](https://github.com/seeul8er/DroneBridge/wiki/Setup-Guide/#connecting-a-rc-transmitter)
+* [Connecting an RC transmitter](https://github.com/seeul8er/DroneBridge/wiki/Setup-Guide/#connecting-a-rc-transmitter)
 
 # Basic hardware & setup
 The basic setup is exactly the same as with EZ-WifiBroadcast.
@@ -91,7 +91,7 @@ With MAVLink based flight controllers it is recommended that you use the single 
 #### osdconfig.txt
     #define MAVLINK
 
-# Connecting a RC transmitter
+# Connecting an RC transmitter
 
 You can use DroneBridge to control your UAV. Currently the FrSky i6S and all OpenTX based RCs are supported.
 
