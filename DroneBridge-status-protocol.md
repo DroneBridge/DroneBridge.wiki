@@ -47,3 +47,29 @@ ch11            | unsigned little endian   | 2 bytes
 ch12            | unsigned little endian   | 2 bytes
 ch13            | unsigned little endian   | 2 bytes
 ch14            | unsigned little endian   | 2 bytes
+
+# Messages received the by status module via UDP coming from a ground control station (app)
+## DroneBridge RC-overwrite message
+
+Allows to overwrite the channel values sent by DroneBridge RC via the control module. Can be used by head trackers etc.. Not intended to be used for regular control of the UAV. Please modify the implementation of the control module for that purpose.
+
+Description     | Values                   | Details
+:-------------: | :--------:               | :--------:
+identifier      | $D                       | 2 bytes
+message id      | 3                        | 1 byte
+ch1             | unsigned little-endian   | 2 bytes
+ch2             | unsigned little-endian   | 2 bytes
+ch3             | unsigned little-endian   | 2 bytes
+ch4             | unsigned little-endian   | 2 bytes
+ch5             | unsigned little-endian   | 2 bytes
+ch6             | unsigned little-endian   | 2 bytes
+ch7             | unsigned little-endian   | 2 bytes
+ch8             | unsigned little endian   | 2 bytes
+ch9             | unsigned little endian   | 2 bytes
+ch10            | unsigned little endian   | 2 bytes
+ch11            | unsigned little endian   | 2 bytes
+ch12            | unsigned little endian   | 2 bytes
+ch13            | unsigned little endian   | 2 bytes
+ch14            | unsigned little endian   | 2 bytes
+
+Channels set to zero will be ignored. Overwrite is only valid for 100ms. To overwrite channels for a longer period of time the update frequency of the RC-overwrite message must be >10Hz. Values must be between 1000-2000.
