@@ -49,6 +49,9 @@ ch13            | unsigned little endian   | 2 bytes
 ch14            | unsigned little endian   | 2 bytes
 
 # Messages received the by status module via UDP coming from a ground control station (app)
+**Attention: The status module is not intended to receive any other information than status updates etc. Only use it for messages that have relatively high update times (>2Hz).
+For any other data please use the communication module and protocol.**
+
 ## DroneBridge RC-overwrite message
 
 Allows to overwrite the channel values sent by DroneBridge RC via the control module. Can be used by head trackers etc.. Not intended to be used for regular control of the UAV. Please modify the implementation of the control module for that purpose.
