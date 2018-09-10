@@ -6,12 +6,12 @@
 * [Connecting an RC transmitter](https://github.com/seeul8er/DroneBridge/wiki/Setup-Guide/#connecting-a-rc-transmitter)
 
 # Basic hardware & setup
-The basic setup is exactly the same as with EZ-WifiBroadcast.
+The basic setup is exactly the same as with EZ-WifiBroadcast. **[Read the Wiki to find out more](https://github.com/seeul8er/DroneBridge/wiki/Supported-Hardware)**
 You need:
 * **Two Raspberry Pis (Pi Zero W should work but Pi 2 or 3 are recommended)**
 * **Two SD cards with min. 4GB storage**
 * **A Pi camera (v1 or v2)**
-* **Two wifi sticks ([Supported wifi adapters](https://github.com/bortek/EZ-WifiBroadcast/wiki/List-of-Wifi-cards-and-doungles))**
+* **Two WiFi sticks ([Supported WiFi adapters](https://github.com/seeul8er/DroneBridge/wiki/Supported-Hardware#wifi-adapters))**
 
 Just write the image onto the SD cards using e.g. [Win32 Disk Imager (Windows)](https://sourceforge.net/projects/win32diskimager/) or your favourite Linux tool (e.g. dd or [some GUI tools](https://www.fossmint.com/3-best-gui-enabled-usb-image-writer-tools-on-linux/))
 Connect the Pi camera module to the raspberry pi that will be on the drone. Make sure your power supply for both Pis provides min. 2A current and stable 5V!
