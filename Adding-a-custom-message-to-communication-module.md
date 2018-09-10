@@ -23,4 +23,4 @@ The parameters destination, type and id are mandatory.
 That's it! Now just send your newly defined message via UDP to the communication module and let it do the rest.
 [Here is an example on how to generate the entire communication message including the CRC32 at the end from a json](https://github.com/seeul8er/DroneBridge/blob/master/communication/db_comm_messages.py#L84). This will return the pure bytes of the message that now can be sent to the communication module (UDP: Port 1605) of the ground station.
 
-With just a few lines of code, a user can implement any custom functionality with ease. No need to waist RC channels. No need to generate bug amounts of traffic.
+With just a few lines of code, a user can implement any custom functionality with ease. No need to waste or flood the carrier with RC channels. No need to generate huge amounts of traffic.
