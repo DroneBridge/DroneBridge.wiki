@@ -73,6 +73,7 @@ Internal antenna can be replaced by external antenna. Needs good cooling.
 * Range (5GHz): ~800-1000m
 
 # Authors
- * Rodizio1 - EZ-WBC project
+ * befinitiv - wifibroadcast
+ * Rodizio1 - EZ-Wifibroadcast project
  * seeul8er - DroneBridge
  * People of the internet and the rc-groups forum
