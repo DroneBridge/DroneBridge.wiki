@@ -18,7 +18,6 @@ A wide angle lens is recommended. There are some V1 models with that.
  * Pi camera module V2+
 
 # Wifi Adapters
-
 Following chipsets should work:
 
  * Atheros AR9271
@@ -30,7 +29,6 @@ Experimental support added in v0.6+. Not much tested, no power patches, might ex
 * Realtek 8812au (RTL8812au)
 
 ## Examples
-
  * CSL 300Mbit Stick (2.4/5Ghz, Diversity, RT5572 chipset)
  * Alfa AWUS036NHA (2.3/2.4Ghz, high power, Atheros AR9271 chipset)
  * Ubiquiti Wifistation USB (2.3/2.4Ghz, high power, Atheros AR9271 chipset)
@@ -42,46 +40,39 @@ Experimental support added in v0.6+. Not much tested, no power patches, might ex
  * AW-NU138 (2.3/2.4Ghz, Atheros AR9271 chipset)
 
 ## Notes
-
 TX-Power as reported by some users & the internet.
 
-**IMPORTANT:** Make sure that you stay within the local EIRP limit. In many countries an EIRP > 100mW is illegal!
+**IMPORTANT:** Make sure that you stay within the local EIRP limit. In many countries an EIRP > 100mW is illegal! A range of 500m-1000m might not sound much in the first place, but it is enough to get 99% of all shots you might want to take when using DroneBridge for aerial photography and many other applications. Some users demonstrated that ranges of 10km or even 34km are possible. However, because of legal concerns and safety precautions it is not recommended to push that far.
 
 ### TPLink TL-WN722N V1
 * TX-Power: ~60mW 
-* Range: ~800-1000m with 2.1dbi stock antennas
+* Range: ~800-1000m with 2.1dBi stock antennas
 
 **IMPORTANT:** Some sellers ship the newer version (V2) instead of the supported V1 & V1.1 hardware revision. The V2 is using a different chipset and is not supported by DroneBridge.
 
 **IMPORTANT:** Under certain circumstances, the second antenna on the PCB causes bad reception. Please disconnect the antenna by removing the white PCB component on the back of the PCB like shown here: [EZ-WBC Wiki](https://github.com/bortek/EZ-WifiBroadcast/wiki/List-of-Wifi-cards-and-doungles#tl-wn722n-v1)
 
 ### AWUS036NHA
-
 * TX-Power: ~280mW 
 * Range (2.4GHz): >1km with directional antennas
 
 ### Ubiquit Wifistation USB
-
 * TX-Power: Value unknown but one of the highest out there
 
 ### AW-NU138
-
 * TX-Power: ~50mW
 
 Internal antenna can be replaced by external antenna. Needs good cooling.
 
 ### CSL 300Mbit stick
-
 * TX-Power: ~30mW
 * Range (5GHz): ~200-300m
 
 ### AWUS051NH & AWUS052NH
-
 * TX-Power: ~330mW 
 * Range (5GHz): ~800-1000m
 
 # Authors
-
  * Rodizio1 - EZ-WBC project
  * seeul8er - DroneBridge
- * People of the internet and rc-groups forum
+ * People of the internet and the rc-groups forum
