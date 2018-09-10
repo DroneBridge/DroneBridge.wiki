@@ -52,17 +52,17 @@
 * ✔ Fixed startup script when manually setting the wifi adapters for the modules
 * ✔ **Support for 12ch MAVLink output via DroneBridge RC.** Or 14ch MAVLink when not using DroneBridge RC (not recommended)
 * ✔ **Control module on UAV side write received RC channel values to shared memory so that plugins can access the channel values**
-* **Control module reports CPU usage and temp of AirPi to ground station** in the same message as the RC RSSI.
-* Support to switch between up to 4 cameras connected via a multi camera module by arducam.
+* ✔ **Control module reports CPU usage and temp of AirPi to ground station** in the same message as the RC RSSI.
+* ✔ Upgrade to Kernel 4.14.66 and publish source on [RPiKernel repository](https://github.com/DroneBridge/RPiKernel)
+* ✔ Allow for RC overrides on DroneBridge control module. Override messages are received by status module and written to corresponding shared memory. Can be used for head tracking etc.
+* (WIP) Add support for RTL8812au cards
+* (WIP) Support to switch between up to 4 cameras connected via a multi camera module by arducam.
 
 ## Betav 0.7 and later...
 * MSP/LTM single port config
-* Add support for RTL8812au cards with imporved driver and maybe a new kernel
-* Create a Buildroot project for DroneBridge (move away from raspbian, easier Kernel development)
 * Upload and verify missions using the android app
 * Rewrite the WBC video module using faster FEC libs and DroneBridge raw protocol
 * Remove all telemetry/MSP/MAVLink related stuff from the image that comes with WBC
-* Allow for RC overrides on DroneBridge control module. Override messages are received by status module and written to corresponding shared memory. Can be used for head tracking etc.
 * Implement diversity reception on all ground modules
 * Allow the creation of missions for iNAV and MAVLink in the Android app
 * Allow DroneBridge to start in "Desktop-Mode" on ground pi to use with mwptools (iNAV) or QGroundControl, AMP Planner 2 UgCS (MAVLInk)
