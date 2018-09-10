@@ -42,7 +42,9 @@ Experimental support added in v0.6+. Not much tested, no power patches, might ex
 ## Notes
 TX-Power as reported by some users & the internet.
 
-**IMPORTANT:** Make sure that you stay within the local EIRP limit. In many countries an EIRP > 100mW is illegal! A range of 500m-1000m might not sound much in the first place, but it is enough to get 99% of all shots you might want to take when using DroneBridge for aerial photography and many other applications. Some users demonstrated that ranges of 10km or even 34km are possible. However, because of legal concerns and safety precautions it is not recommended to push that far.
+**IMPORTANT:** Make sure that you stay within the local EIRP limit. In many countries an EIRP > 100mW is illegal! A range of 500m-1000m might not look like much at first glance, but it is enough to get 99% of all shots you might want to take when using DroneBridge for aerial photography and many other applications. 
+
+Some users demonstrated that ranges of 10km or even 34km are possible. However, because of legal concerns and safety precautions it is not recommended to push that far.
 
 ### TPLink TL-WN722N V1
 * TX-Power: ~60mW 
