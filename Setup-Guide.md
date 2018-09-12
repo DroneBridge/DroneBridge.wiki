@@ -74,7 +74,10 @@ By default the configuration of DroneBridge should work with iNAV.
 Since DroneBridge Beta v0.3 the MAVLink protocol is supported by all modules (control, telemetry, app)
 ### Hardware setup
 
- - Connect your Raspberry Pi 3,3V UART to the `TELEM1` port of your flight controller.
+ - Connect your Raspberry Pi 3,3V UART to the `TELEM1` or `TELEM2` port of your flight controller.
+ - **You do not need to connect the red wire (5V) if you power your Pixhawk through some other device!**
+
+![connection pi pixhawk](https://discuss.ardupilot.org/uploads/default/original/2X/f/f837b6b1116ec02c3490e34035c2f09da5a62936.jpg)
 
 ### DroneBridge configuration
 With MAVLink based flight controllers it is recommended that you use the single port config of DroneBridge with a transparent pass through. This means that only one serial connection exists between FC and AirPi. All data over this serial port is handled by the control module on the AirPi. The control module will send packets of 128 bytes each to the telemetry module on the GroundPi. Do not use this option if you do not have a constant stream of data!
