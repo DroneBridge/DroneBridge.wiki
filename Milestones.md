@@ -59,10 +59,11 @@
 * (WIP) Support to switch between up to 4 cameras connected via a multi camera module by arducam.
 
 ## Betav 0.7 and later...
-* MSP/LTM single port config
-* Upload and verify missions using the android app
-* Rewrite the WBC video module using faster FEC libs and DroneBridge raw protocol
 * Remove all telemetry/MSP/MAVLink related stuff from the image that comes with WBC
+* Allow TCP connections for telemetry, video and status module: Support for multiple endpoints connected to DroneBridge. Connections will be independent from IP checker. Keep UDP only support for communication - & proxy module as correct transmissions can not be guaranteed (bidirectional) and endpoint needs to init retransmission.
+* Rewrite the WBC video module using faster FEC libs and DroneBridge raw protocol
 * Implement diversity reception on all ground modules
+* Upload and verify missions using the android app
 * Allow the creation of missions for iNAV and MAVLink in the Android app
 * Allow DroneBridge to start in "Desktop-Mode" on ground pi to use with mwptools (iNAV) or QGroundControl, AMP Planner 2 UgCS (MAVLInk)
+* MSP/LTM single port config
