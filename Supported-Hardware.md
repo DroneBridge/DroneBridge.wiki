@@ -52,7 +52,7 @@ Some users demonstrated that ranges of 10km or even 34km are possible. However, 
 
 **IMPORTANT:** Some sellers ship the newer version (V2) instead of the supported V1 & V1.1 hardware revision. The V2 is using a different chipset and is not supported by DroneBridge.
 
-**IMPORTANT:** Under certain circumstances, the second antenna on the PCB causes bad reception. Please disconnect the antenna by removing the white PCB component on the back of the PCB like shown here: [EZ-WBC Wiki](https://github.com/bortek/EZ-WifiBroadcast/wiki/List-of-Wifi-cards-and-doungles#tl-wn722n-v1)
+**Note:** The PCB/chip has got a second antenna port. Soldering a second antenna to it might increase the robustness of the link.
 
 ### AWUS036NHA
 * TX-Power: ~280mW 
