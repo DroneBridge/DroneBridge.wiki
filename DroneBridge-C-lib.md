@@ -2,7 +2,7 @@
 The lib is very simple and provides some convenience functions to help you get started. 
 They set up a socket with a BPF filter according to the DroneBridge raw protocol and give you easy to use functions to send data.
 
-It is optimized to cause minimum lag and cpu load.
+It is optimized to cause minimum lag and CPU load.
 
 ## Example: Send & receive data
 A simple program that can send packets and receive other DroneBridge packets on (DroneBridge raw) ports 8 & 9
@@ -61,7 +61,7 @@ close(lr_socket_recv_only);
 ``` 
 
 ## Example: Read/Write info from/to other modules
-A lot of the DroneBridge modules create shared memory segments where they place data that might be usefull to other applications.
+A lot of the DroneBridge modules create shared memory segments where they place data that might be useful to other applications.
 
 The control module e.g. writes the RC values to the shared memory from where other modules can access that information. The OSD also reads a lot of information from the shared memory. The C lib gives you some simple functions to access the memory.
 
@@ -81,7 +81,7 @@ wifibroadcast_rx_status_t_sysair *wbc_sys_air_status = wbc_sysair_status_memory_
 ```
 
 ## Example: Get smartphone IP
-The IP Checker modules write the IP of the desired destination device to a shared memory segemnt. That way unidirectional UDP streams can be addressed correctly.
+The IP Checker modules write the IP of the desired destination device to a shared memory segment. That way unidirectional UDP streams can be addressed correctly.
 
 ```C
 #include "../common/db_get_ip.h"
