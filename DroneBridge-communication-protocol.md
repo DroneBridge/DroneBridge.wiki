@@ -28,6 +28,7 @@ Return a standard set of settings
 ```
 
 ## Specific settings request
+**Deprecated**
 ```javascript
 { "destination": 1, 
   "type": "settingsrequest",
@@ -39,19 +40,22 @@ Return a standard set of settings
 }
 ```
 
+Request of specific sections and keys of the config file. Destination can be 1, 2, 5
 ```javascript
-{ "destination": 2, 
+{ "destination": 1, 
   "type": "settingsrequest",
   "request": "db",
   "id": 1234,
   "settings": {
-    "Air": ["communication_id", "en_control"],
-    "Ground": ["communication_id", "en_tel"]
+    "COMMON": ["communication_id", "rc_proto"],
+    "GROUND": ["datarate", "en_control", "wifi_ap_if"],
+    "AIR": ["datarate", "keyframerate"]
   }
 }
 ```
 
 ## Settings response
+**Deprecated**
 ```javascript
 { "destination": 4, 
   "type": "settingsresponse",
@@ -66,17 +70,28 @@ Return a standard set of settings
 }
 ```
 
+Response of specific sections and keys of the config file. Multiple responses possible if requested from UAV and ground station.
 ```javascript
-{ "destination": 4, 
+{
+  "destination": 4,
   "type": "settingsresponse",
   "response": "db",
   "origin": "drone",
   "id": 1234,
-  "settings":
-     {
-       "name1": "value1",
-       "name2": "value2"
-     }
+  "settings": {
+    "COMMON": {
+      "name1": "value1",
+      "name2": "value2"
+    },
+    "GROUND": {
+      "name3": "value3",
+      "name4": "value4"
+    },
+    "AIR": {
+      "name5": "value5",
+      "name6": "value6"
+    }
+  }
 }
 ```
 
@@ -90,7 +105,8 @@ MSP commands get sent directly by the communication module. They get addressed d
 }
 ```
 
-## Settings change: Wifibroadcast
+## Settings change: WifiBroadcast
+**deprecated**
 ```javascript
 { "destination": 2, 
   "type": "settingschange",
@@ -105,6 +121,7 @@ MSP commands get sent directly by the communication module. They get addressed d
 ```
 
 ## Settings change: DroneBridge
+Change specific settings of the specified sections. Destination can be 1, 2 or 5
 ```javascript
 {
   "destination": 2,
@@ -112,18 +129,22 @@ MSP commands get sent directly by the communication module. They get addressed d
   "change": "db",
   "id": 4321,
   "settings": {
-    "Ground": {
-      "port_smartphone_comm": "1603",
-      "mode": "m",
-      "communication_id": "111"
+    "COMMON": {
+      "freq": "2472",
+      "communication_id": "202"
     },
-    "Air": {
-      "mode": "m",
-      "communication_id": "111"
+    "GROUND": {
+      "joy_interface": "0",
+      "wifi_ap_if": "internal"
+    },
+    "AIR": {
+      "en_plugin": "Y",
+      "video_bitrate": "auto"
     }
   }
 }
 ```
+Followed by a settings change success message
 
 ## Settings change: GoPro
 ```javascript
